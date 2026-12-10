@@ -16,6 +16,7 @@ A [Hermes Agent](https://hermes-agent.nousresearch.com/docs) skin based on the D
 - The skin is single-mode (dark). Missing values inherit from the default Hermes skin.
 - The `customCSS` block injects Digital Parasite colors into the Hermes Desktop GUI (chat background and sidebar) and forces square corners (`--radius-scalar: 0`, `border-radius: 0`).
 - Includes a custom spinner with faces `(✨)`, `(🎀)`, `(⚡)` and thinking verbs (pulsing, infecting, glitching, parasiting, morphing, clinking).
+- Hermes 1.0 redesign ("portal" shell): the `customCSS` block also re-points the shell's own palette primitives (`--portal-raw-*`) at the Digital Parasite colors and sets its corner radii to 0 (`--portal-radius-*`), because the redesigned UI ignores the skin's accent on its own. Apply with `hermes skin use <name>`; the change is live within about a second.
 
 Based on the Hermes skin system — see [CONTRIBUTING.md](https://github.com/NousResearch/hermes-agent/blob/main/CONTRIBUTING.md#adding-a-skin--theme).
 

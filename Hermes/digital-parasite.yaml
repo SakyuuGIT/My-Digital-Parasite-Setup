@@ -11,6 +11,8 @@ colors:
   banner_dim: "#6b6880"
   banner_text: "#e8e6f0"
   ui_accent: "#ff2d7a"
+  ui_text: "#e8e6f0"
+  ui_border: "#2a2a3f"
   ui_label: "#39ff88"
   ui_ok: "#39ff88"
   ui_error: "#ff2d7a"
@@ -73,3 +75,39 @@ customCSS: |
   .hermes-chat { background: #0a0a12; color: #e8e6f0; }
   .hermes-sidebar { background: #12121f; border-color: #2a2a3f; }
   .hermes-accent { color: #ff2d7a; }
+  /* Hermes 1.0 redesign ("portal" shell): its colours come from --portal-raw-* primitives, which default to Nous blue/navy.
+     Re-point them at the Digital Parasite palette. html:root[...] outranks the shell's own :root[...] and [data-portal-accent] rules (the :not(#id) adds id specificity). */
+  html:root[data-shell="portal"]:not(#hermes-skin) {
+    --portal-raw-blue: #ff2d7a;
+    --portal-raw-blue-ink-dark: #ff2d7a;
+    --portal-raw-accent: #ff2d7a;
+    --portal-raw-accent-on: #0a0a12;
+    --portal-raw-accent-ink-light: #b0124f;
+    --portal-raw-accent-ink-dark: #ff2d7a;
+    --portal-raw-navy: #0a0a12;
+    --portal-raw-navy-channels: 10 10 18;
+    --portal-raw-elevated-dark: #12121f;
+    --portal-raw-floating-dark: #1a1a2c;
+    --portal-raw-green: #39ff88;
+    --portal-raw-green-ink-dark: #39ff88;
+    --portal-raw-cyan: #00e5ff;
+    --portal-raw-amber: #ffd93d;
+    --portal-raw-orange: #ffb02d;
+    --portal-raw-badge-neutral-strong: #2a2a3f;
+    --portal-raw-voice-halo: rgb(255 45 122 / 0.28);
+    --portal-surface-tint: #2a2a3f;
+    --portal-status-chip-fill: #12121f;
+    /* Square: every corner of the shell at 0 (pills and avatars keep --portal-radius-round). */
+    --portal-radius-chip: 0;
+    --portal-radius-control: 0;
+    --portal-radius-card: 0;
+    --portal-radius-surface: 0;
+    --portal-radius-tile: 0;
+    --portal-radius-floating: 0;
+    --portal-radius-panel: 0;
+    --portal-radius-composer: 0;
+    --portal-radius-composer-control: 0;
+    --portal-radius-frame: 0;
+    --portal-radius-settings-link: 0;
+    --portal-radius-settings-nav-row: 0;
+  }
