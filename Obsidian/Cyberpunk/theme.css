@@ -99,12 +99,12 @@
   --titlebar-background-focused: #0a0a0f;
 
   /* Graph */
-  --graph-line: rgba(0, 245, 255, 0.15);
-  --graph-node: #00f5ff;
-  --graph-node-unresolved: #606080;
-  --graph-node-focused: #ff006e;
-  --graph-node-tag: #b300ff;
-  --graph-node-attachment: #ff4500;
+  --graph-line: rgba(107, 104, 128, 0.2);
+  --graph-node: #ff2d7a;
+  --graph-node-unresolved: #6b6880;
+  --graph-node-focused: #00e5ff;
+  --graph-node-tag: #ffd93d;
+  --graph-node-attachment: #39ff88;
 
   /* Tags */
   --tag-color: #b300ff;

@@ -1,6 +1,6 @@
 # YASB — Digital Parasite (Akira)
 
-A [YASB](https://github.com/amnweb/yasb) bar based on the [Akira](https://github.com/AmNweb/Akira_YASB) theme by AmNweb, recolored with the Digital Parasite palette. i3WM-inspired: square corners, no rounding, bar positioned at the top with a rose bottom border.
+A [YASB](https://github.com/amnweb/yasb) bar based on the [Akira](https://github.com/AmNweb/Akira_YASB) theme by AmNweb, recolored with the Digital Parasite palette. i3WM-inspired: square corners, no rounding, bar positioned at the bottom of the screen with a rose top border.
 
 ## Installation
 
@@ -11,7 +11,7 @@ A [YASB](https://github.com/amnweb/yasb) bar based on the [Akira](https://github
 
 ## Notes
 
-- The bar is positioned at the **top** of the screen with a rose bottom border (`border-bottom: 1px solid`).
+- The bar is positioned at the **bottom** of the screen with a rose top border (`border-top: 1px solid`). Set `alignment.position: top` in `config.yaml` (and swap the border back to `border-bottom` in `styles.css`) for a top bar.
 - Square corners, no rounding — matches the angular Digital Parasite aesthetic.
 - Adjust `image_path` in `config.yaml` to point to your wallpaper folder.
 

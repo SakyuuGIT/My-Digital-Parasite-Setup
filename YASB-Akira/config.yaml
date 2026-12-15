@@ -11,7 +11,7 @@ bars:
     - '*'
     class_name: yasb-bar
     alignment:
-      position: top
+      position: bottom
       align: center
     animation:
       enabled: true

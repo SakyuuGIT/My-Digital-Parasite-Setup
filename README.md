@@ -15,7 +15,7 @@ A collection of themes and configuration files for my Windows environment, built
 | 🪟 [Komorebi](./Komorebi) | Tiling WM config + shortcuts | `komorebi.json` + `whkdrc` |
 | 💻 [Windows Terminal](./Powershell) | Windows Terminal settings and color scheme | `settings.json` |
 | 📟 [YASB (Okinami)](./YASB) | Okinami-based YASB bar | `config.yaml` + `styles.css` — [Source: MrDLingters/Okinami_YASB](https://github.com/MrDLingters/Okinami_YASB) |
-| 📟 [YASB (Akira)](./YASB-Akira) | i3WM-inspired YASB bar (square, no rounding) | `config.yaml` + `styles.css` — [Source: AmNweb/Akira_YASB](https://github.com/AmNweb/Akira_YASB) |
+| 📟 [YASB (Akira)](./YASB-Akira) | i3WM-inspired YASB bar (square, no rounding, bottom of the screen) | `config.yaml` + `styles.css` — [Source: AmNweb/Akira_YASB](https://github.com/AmNweb/Akira_YASB) |
 | 📟 [YASB (Shibumi)](./YASB-Shibumi) | Hyprland-inspired YASB bar | `config.yaml` + `styles.css` — [Source: AmNweb/Shibumi_YASB](https://github.com/AmNweb/Shibumi_YASB) |
 | 🤖 [Hermes](./Hermes) | Hermes Agent skin | `digital-parasite.yaml` |
 | 🌐 [Chrome / Edge](./Chrome) | Browser theme (Manifest V3) | `manifest.json` |
@@ -23,6 +23,7 @@ A collection of themes and configuration files for my Windows environment, built
 | 🦊 [Firefox](./Firefox) | Firefox theme (square UI) | `manifest.json`, `userChrome.css` |
 | 🌙 [Dark Reader](./Dark-Reader) | Dark Reader settings (JSON) | `digital-parasite-darkreader.json` |
 | 📓 [Obsidian](./Obsidian) | Obsidian theme (Cyberpunk-based) | `Cyberpunk/theme.css` |
+| 🗂️ [Rusty Files](./Rusty-Files) | Rusty Files theme folder + icons | `Digital Parasite/theme.toml` |
 | 🖼️ [Wallpaper](./Wallpaper) | Digital Parasite wallpapers | `Capri wallpaper.jpg` |
 | 🎯 [Kovaak's](./Kovaak) | Kovaak's aim trainer theme | `! Sakyuu - Digital Parasite.json` |
 | 🎮 [Steam](./Steam) | Steam client theme (Millennium) | `Steam.css` |
@@ -61,6 +62,7 @@ Some themes load stylesheets or other resources from their upstream projects, so
 - **YASB / Okinami:** [MrDLingters/Okinami_YASB](https://github.com/MrDLingters/Okinami_YASB) by Darren Lingters — bar structure and color-scheme switching.
 - **YASB / Akira:** [AmNweb/Akira_YASB](https://github.com/AmNweb/Akira_YASB) — i3WM-inspired layout.
 - **YASB / Shibumi:** [AmNweb/Shibumi_YASB](https://github.com/AmNweb/Shibumi_YASB) — Hyprland-inspired layout.
+- **Rusty Files:** [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) — file manager
 - **Hermes Agent:** [Official website](https://hermes-agent.nousresearch.com/docs)
 - **Obsidian Cyberpunk theme:** [nxxxsooo/obsidian-cyberpunk-theme](https://github.com/nxxxsooo/obsidian-cyberpunk-theme)
 - **Chrome / Edge:** Browser theme via Manifest V3 theme API.

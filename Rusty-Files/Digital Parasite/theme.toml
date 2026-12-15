@@ -1,0 +1,25 @@
+# Digital Parasite (Capri, Cyberpunk: Edgerunners 2) as a rustyfiles theme folder.
+# For the colours as they are, choose Settings > Appearance > Background material > Solid.
+
+[dark]
+window_bg = "#0A0A12"
+titlebar_bg = "#0A0A12"
+sidebar_bg = "#0A0A12"
+content_bg = "#0A0A12"
+card_bg = "#12121F"
+bar_bg = "#12121F"
+tile_bg = "#12121F"
+tile_hover = "#FF2D7A22"
+border = "#2A2A3F"
+divider = "#2A2A3F"
+text = "#E8E6F0"
+text_secondary = "#6B6880"
+text_tertiary = "#4A4860"
+accent = "#FF2D7A"
+accent_text = "#0A0A12"
+hover = "#FF2D7A18"
+pressed = "#FF2D7A2E"
+selection = "#FF2D7A33"
+selection_border = "#FF2D7A"
+tab_active = "#12121F"
+danger = "#FFD93D"
