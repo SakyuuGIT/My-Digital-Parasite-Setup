@@ -1,7 +1,7 @@
-mode: keyboardOnlyFullyHide
+mode: never
 showTemporarilyHotkey: Alt+Escape
 toggleAlwaysShowHotkey: Alt+`
 toggleAlwaysShowMouseEvent: disabled
 showTemporarilyDurationMs: 1000
-winKeyAction: showTaskbarOpenStartIfShown
+winKeyAction: defaultWindowsBehavior
 oldTaskbarOnWin11: 0
