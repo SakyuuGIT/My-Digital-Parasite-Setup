@@ -14,7 +14,7 @@ theme
 	item
 	{
 		opacity = 100
-		radius = 14
+		radius = 0
 		prefix = 1
 
 		text
@@ -46,7 +46,7 @@ theme
 		size = 1
 		color = #ff2d7a
 		opacity = 100
-		radius = 16
+		radius = 0
 	}
 
 	shadow

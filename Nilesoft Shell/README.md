@@ -19,6 +19,7 @@ A Nilesoft Shell theme using the Digital Parasite palette. Includes a rose borde
 ## Notes
 
 - The theme includes a rose border around context menus.
+- Menu, item and border `radius` are all `0`, so the context menu is fully square. Windows 11 can still round the popup itself: keep the Windhawk **Disable rounded corners in Windows 11** mod enabled.
 - Adapted from the Catppuccin Macchiato palette with Digital Parasite colors applied.
 
 ---
