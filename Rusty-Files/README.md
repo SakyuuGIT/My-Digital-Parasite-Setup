@@ -13,7 +13,7 @@ A Digital Parasite theme folder for [Rusty Files](https://github.com/gelenmedya/
 
 - Dark mode only (`[dark]` table in `theme.toml`). Keys that are not set keep the app's own values.
 - `icons/folder.svg` and `icons/file.svg` replace the default folder and file icons. Executable and shortcut icons are left untouched.
-- A Rusty Files theme cannot change corner radius: the shell stays as the app draws it, so this one folder serves both the square and the rounded variants.
+- The folder and file icons are drawn with square corners and mitered joins. A Rusty Files theme cannot change the app's own corner radius (cards, tiles, menus and buttons use fixed radii built into the app), so those stay slightly rounded; the same theme folder serves both the square and the rounded variants.
 - The Dock (taskbar replacement) is not themed here and is best left off if you stream, since OBS and audio tools rely on the Windows taskbar and tray.
 
 ## Credits
