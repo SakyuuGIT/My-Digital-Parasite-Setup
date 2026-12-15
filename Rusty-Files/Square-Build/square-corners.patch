@@ -1,0 +1,12 @@
+diff --git a/src/shaders.hlsl b/src/shaders.hlsl
+index 2f9a00c..3b3eb14 100644
+--- a/src/shaders.hlsl
++++ b/src/shaders.hlsl
+@@ -263,6 +263,7 @@ float2 to_tile_position(float2 unit_vertex, AtlasTile tile) {
+ 
+ // Selects corner radius based on quadrant.
+ float pick_corner_radius(float2 center_to_point, Corners corner_radii) {
++    return 0.0; // square build: every corner square (Digital Parasite)
+     if (center_to_point.x < 0.) {
+         if (center_to_point.y < 0.) {
+             return corner_radii.top_left;
