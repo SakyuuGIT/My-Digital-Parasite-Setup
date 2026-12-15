@@ -23,7 +23,6 @@ A collection of themes and configuration files for my Windows environment, built
 | 🦊 [Firefox](./Firefox) | Firefox theme (square UI) | `manifest.json`, `userChrome.css` |
 | 🌙 [Dark Reader](./Dark-Reader) | Dark Reader settings (JSON) | `digital-parasite-darkreader.json` |
 | 📓 [Obsidian](./Obsidian) | Obsidian theme (Cyberpunk-based) | `Cyberpunk/theme.css` |
-| 🫥 [Taskbar Hider](./Taskbar-Hider) | Keeps the Windows taskbar hidden (YASB replaces it) | `hide-taskbar.ps1` |
 | 🗂️ [Rusty Files](./Rusty-Files) | Rusty Files theme folder + icons | `Digital Parasite/theme.toml` |
 | 🖼️ [Wallpaper](./Wallpaper) | Digital Parasite wallpapers | `Capri wallpaper.jpg` |
 | 🎯 [Kovaak's](./Kovaak) | Kovaak's aim trainer theme | `! Sakyuu - Digital Parasite.json` |

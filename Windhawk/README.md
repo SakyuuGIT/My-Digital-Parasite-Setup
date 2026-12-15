@@ -19,7 +19,7 @@ Thirteen [Windhawk](https://windhawk.net/) mod configurations themed with the Di
 | 2 | `Alt-Tab-per-Monitor.yaml` | Alt+Tab Per Monitor | Alt+Tab switcher scoped per monitor |
 | 3 | `Middle-Click-to-Close-on-the-Taskbar.yaml` | Middle-Click to Close on Taskbar | Middle-click a taskbar button to close the window |
 | 4 | `Resource-Redirect.yaml` | Resource Redirect | Redirect system icons to Sweet Rainbow icon theme |
-| 5 | `Taskbar-Auto-Hide-Keyboard-Only.yaml` | Taskbar Auto-Hide Fine Tuning | Keyboard-only auto-hide with hotkeys |
+| 5 | `Taskbar-Z-Order-Override.yaml` | Taskbar Z-Order Override | Keeps the taskbar below other windows so the YASB bar stays on top of it |
 | 6 | `Taskbar-Auto-Hide-Speed.yaml` | Taskbar Auto-Hide Speed | Faster taskbar auto-hide animation |
 | 7 | `Taskbar-On-Top.yaml` | Taskbar on Top for Windows 11 | Move taskbar to the top of the screen |
 | 8 | `Taskbar-Tray-System-Icon-Tweaks.yaml` | Taskbar Tray System Icon Tweaks | Hide system tray icons, show desktop button |
