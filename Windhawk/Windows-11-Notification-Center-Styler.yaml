@@ -5,8 +5,8 @@ styleConstants:
   - 'SubText = #a8a6bc'
   - 'BG = #0a0a12'
   - 'BG2 = #12121f'
-  - 'Border = #12121f'
-  - CR = 16
+  - 'Border = #ff2d7a'
+  - CR = 0
 controlStyles:
   - target: Grid#NotificationCenterGrid
     styles:
@@ -84,7 +84,7 @@ controlStyles:
       - Background:=$CommonBgBrush
       - BorderThickness=1
       - CornerRadius=$CR
-      - BorderBrush=#Border
+      - BorderBrush=$Border
   - target: JumpViewUI.SystemItemListViewItem > Grid#LayoutRoot > Border#BackgroundBorder
     styles:
       - FocusVisualPrimaryThickness=0,0,0,0

@@ -6,8 +6,8 @@ styleConstants:
   - 'BG2 = #0d0d18'
   - 'Text = #e8e6f0'
   - 'Text2 = #c8c6d8'
-  - CR = 6
-  - 'Border = #00e5ff'
+  - CR = 0
+  - 'Border = #ff2d7a'
 controlStyles:
   - target: Border#AcrylicBorder
     styles:
