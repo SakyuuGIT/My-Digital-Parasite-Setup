@@ -1,0 +1,10 @@
+/* Digital Parasite for Vivaldi: square corners on every piece of the browser UI.
+   Vivaldi reads every *.css file in this folder (Settings > Appearance > Custom UI Modifications). */
+:root {
+  --radius: 0px !important;
+  --radiusHalf: 0px !important;
+  --radiusCap: 0px !important;
+}
+*, *::before, *::after {
+  border-radius: 0 !important;
+}

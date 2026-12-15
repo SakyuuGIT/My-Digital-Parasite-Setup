@@ -23,6 +23,7 @@ A collection of themes and configuration files for my Windows environment, built
 | 🦊 [Firefox](./Firefox) | Firefox theme (square UI) | `manifest.json`, `userChrome.css` |
 | 🌙 [Dark Reader](./Dark-Reader) | Dark Reader settings (JSON) | `digital-parasite-darkreader.json` |
 | 📓 [Obsidian](./Obsidian) | Obsidian theme (Cyberpunk-based) | `Cyberpunk/theme.css` |
+| 🌐 [Vivaldi](./Vivaldi) | Square Vivaldi interface (CSS modification) | `digital-parasite.css` |
 | 🗂️ [Rusty Files](./Rusty-Files) | Rusty Files theme folder + icons | `Digital Parasite/theme.toml` |
 | 🖼️ [Wallpaper](./Wallpaper) | Digital Parasite wallpapers | `Capri wallpaper.jpg` |
 | 🎯 [Kovaak's](./Kovaak) | Kovaak's aim trainer theme | `! Sakyuu - Digital Parasite.json` |
@@ -63,6 +64,7 @@ Some themes load stylesheets or other resources from their upstream projects, so
 - **YASB / Akira:** [AmNweb/Akira_YASB](https://github.com/AmNweb/Akira_YASB) — i3WM-inspired layout.
 - **YASB / Shibumi:** [AmNweb/Shibumi_YASB](https://github.com/AmNweb/Shibumi_YASB) — Hyprland-inspired layout.
 - **Rusty Files:** [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) — file manager
+- **Vivaldi:** [Official website](https://vivaldi.com/) — browser with a web-based interface
 - **Hermes Agent:** [Official website](https://hermes-agent.nousresearch.com/docs)
 - **Obsidian Cyberpunk theme:** [nxxxsooo/obsidian-cyberpunk-theme](https://github.com/nxxxsooo/obsidian-cyberpunk-theme)
 - **Chrome / Edge:** Browser theme via Manifest V3 theme API.
