@@ -14,4 +14,4 @@ The `Palette.ini` file (located in `Saved/Config/WindowsNoEditor/`) controls the
 
 ## Credits
 
-Based on the user's existing Kovaak's themes (Catppuccin Macchiato, Kanagawa Wave, etc.), recolored with the Digital Parasite palette.
+Based on existing Kovaak's themes (Catppuccin Macchiato, Kanagawa Wave, etc.), recolored with the Digital Parasite palette.

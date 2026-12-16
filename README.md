@@ -10,7 +10,7 @@ A collection of themes and configuration files for my Windows environment, built
 | --- | --- | --- |
 | 🎨 [Discord](./Discord) | Digital Parasite Discord theme | CSS theme based on system24 by [refact0r](https://github.com/refact0r/system24) |
 | 🎥 [OBS Studio](./OBS-Studio) | Digital Parasite OBS theme | `DigitalParasite.ovt` |
-| ⚡ [Windhawk](./Windhawk) | Eleven mod configurations | Files are stored directly in `Windhawk/` |
+| ⚡ [Windhawk](./Windhawk) | Twelve mod configurations | Files are stored directly in `Windhawk/` |
 | 🐚 [Nilesoft Shell](./Nilesoft%20Shell) | Digital Parasite shell theme | `theme.nss` |
 | 🪟 [Komorebi](./Komorebi) | Tiling WM config + shortcuts | `komorebi.json` + `whkdrc` |
 | 💻 [Windows Terminal](./Powershell) | Windows Terminal settings and color scheme | `settings.json` |
@@ -24,7 +24,7 @@ A collection of themes and configuration files for my Windows environment, built
 | 🌙 [Dark Reader](./Dark-Reader) | Dark Reader settings (JSON) | `digital-parasite-darkreader.json` |
 | 📓 [Obsidian](./Obsidian) | Obsidian theme (Cyberpunk-based) | `Cyberpunk/theme.css` |
 | 🌐 [Vivaldi](./Vivaldi) | Square Vivaldi interface (CSS modification) | `digital-parasite.css` |
-| 🗂️ [Rusty Files](./Rusty-Files) | Rusty Files theme folder + icons | `Digital Parasite/theme.toml` |
+| 🗂️ [Rusty Files](./Rusty-Files) | Rusty Files theme folder + icons | `Digital Parasite/theme.toml`, `Square-Build/` (fully square build) |
 | 🖼️ [Wallpaper](./Wallpaper) | Digital Parasite wallpapers | `Capri wallpaper.jpg` |
 | 🎯 [Kovaak's](./Kovaak) | Kovaak's aim trainer theme | `! Sakyuu - Digital Parasite.json` |
 | 🎮 [Steam](./Steam) | Steam client theme (Millennium) | `Steam.css` |

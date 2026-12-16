@@ -72,6 +72,10 @@ customCSS: |
     --radius-scalar: 0;
   }
   * { border-radius: 0 !important; }
+  /* The open agent card's pink outline is an SVG <rect rx=9>: border-radius does not reach it, the CSS rx/ry properties do. */
+  .portal-agent-outline rect { rx: 0 !important; ry: 0 !important; }
+  /* Composer Send / Talk to Hermes / Stop: the shell sets their radius to --portal-radius-round with !important, so match its selector plus an id. */
+  html:root[data-shell="portal"]:not(#hermes-skin) [data-portal-composer] :is(.portal-composer-send, .portal-composer-talk, .portal-composer-stop) { border-radius: 0 !important; }
   .hermes-chat { background: #0a0a12; color: #e8e6f0; }
   .hermes-sidebar { background: #12121f; border-color: #2a2a3f; }
   .hermes-accent { color: #ff2d7a; }

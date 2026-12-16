@@ -1,6 +1,6 @@
 # Windhawk — Digital Parasite
 
-Thirteen [Windhawk](https://windhawk.net/) mod configurations themed with the Digital Parasite palette.
+Twelve [Windhawk](https://windhawk.net/) mod configurations themed with the Digital Parasite palette.
 
 ## Installation
 

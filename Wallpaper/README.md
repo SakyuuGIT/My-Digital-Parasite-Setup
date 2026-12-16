@@ -2,8 +2,6 @@
 
 Wallpapers for the Digital Parasite theme. Place them in your wallpaper folder and point YASB's wallpapers widget to this directory.
 
-Source folder on PC: `D:\Images\Wallpaper YASB\Digital Parasite`
-
 ## Files
 
 ### Capri
@@ -47,7 +45,7 @@ In `config.yaml`, set the wallpapers widget `image_path` to this folder:
 wallpapers:
   type: "yasb.wallpapers.WallpapersWidget"
   options:
-    image_path: "D:/Images/Wallpaper YASB/Digital Parasite"
+    image_path: "C:/path/to/your/wallpapers/Digital Parasite"
 ```
 
 ---
