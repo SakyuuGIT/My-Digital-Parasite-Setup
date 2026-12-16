@@ -8,7 +8,4 @@
 *, *::before, *::after {
   border-radius: 0 !important;
 }
-/* No side panel strip: the extensions' side panels add one, and it is not used. */
-#panels-container {
-  display: none !important;
-}
+/* The side panel strip is hidden and shown with Vivaldi's own toggle (F4 or Ctrl+Shift+S), so no CSS hides it. */

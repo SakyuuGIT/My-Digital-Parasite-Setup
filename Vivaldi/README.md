@@ -14,6 +14,7 @@ A square Digital Parasite setup for [Vivaldi](https://vivaldi.com/): a CSS modif
 
 - `digital-parasite.css` sets Vivaldi's `--radius` variables to 0 and forces `border-radius: 0` on every interface element. It styles the interface only, not web pages.
 - Operating-system menus and the window frame are drawn by Windows; use the Windhawk mod that disables rounded corners for those.
+- The side panel strip is shown and hidden with Vivaldi's own **Toggle Side Panel** command (`F4`). To also use `Ctrl+Shift+S`, open **Settings → Keyboard → Shortcuts**, add it to *Toggle Side Panel*, and remove it from *Toggle Status Bar*, which uses it by default.
 - Vivaldi keeps the CSS folder path in its profile, so updates keep the modification.
 
 ---
