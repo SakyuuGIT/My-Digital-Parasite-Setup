@@ -28,6 +28,8 @@ Rusty Files draws every rounded corner in its GPU shader, so square corners need
 
 An app update (Velopack) replaces the binary and brings the rounded corners back: rebuild after updating.
 
+This is a workaround: a native corner-roundness option is planned upstream (see [issue #3114](https://github.com/gelenmedya/rustyfiles/issues/3114)).
+
 ## Credits
 
 - **Rusty Files:** [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles)
