@@ -1,0 +1,7 @@
+bg=RRGGBB
+line=RRGGBB
+hover=RRGGBB
+active=RRGGBB
+accent=RRGGBB
+text=RRGGBB
+dim=RRGGBB

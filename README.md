@@ -35,6 +35,7 @@ A collection of themes and configuration files for my Windows environment, built
 | 🐚 [Nilesoft Shell](./Nilesoft%20Shell) | Digital Parasite shell theme | `theme.nss` |
 | 🪟 [Komorebi](./Komorebi) | Tiling WM config + shortcuts | `komorebi.json` + `whkdrc` |
 | 💻 [Windows Terminal](./Powershell) | Windows Terminal settings and color scheme | `settings.json` |
+| 🦀 [WinRust](./WinRust) | Taskbar / file manager theme, square and rounded, accent line on the bar | `Apply-DigitalParasite.ps1` + `palette.example.txt` |
 | 📟 [YASB (Okinami)](./YASB) | Okinami-based YASB bar | `config.yaml` + `styles.css` — [Source: MrDLingters/Okinami_YASB](https://github.com/MrDLingters/Okinami_YASB) |
 | 📟 [YASB (Akira)](./YASB-Akira) | i3WM-inspired YASB bar (square, no rounding, bottom of the screen) | `config.yaml` + `styles.css` — [Source: AmNweb/Akira_YASB](https://github.com/AmNweb/Akira_YASB) |
 | 📟 [YASB (Shibumi)](./YASB-Shibumi) | Hyprland-inspired YASB bar | `config.yaml` + `styles.css` — [Source: AmNweb/Shibumi_YASB](https://github.com/AmNweb/Shibumi_YASB) |
