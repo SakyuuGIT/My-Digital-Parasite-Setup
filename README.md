@@ -4,7 +4,7 @@
 
 <br><br>
 
-<a href="https://sakyuugit.github.io/digital-parasite-preview/"><img src="docs/assets/badges/site.png" alt="Open the site"></a>
+<a href="https://sakyuugit.github.io/My-Digital-Parasite-Setup/"><img src="docs/assets/badges/site.png" alt="Open the site"></a>
 <img src="docs/assets/badges/apps.png" alt="themed apps">
 <br>
 <img src="docs/assets/badges/corners.png" alt="corners: square">
