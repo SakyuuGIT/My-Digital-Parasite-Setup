@@ -1,0 +1,623 @@
+/*
+ * SoundCloud UI Toolkit — shared color + radius tokens
+ *
+ * Used by the toolbar popup and by themes.css (SoundCloud mapping).
+ * Color: gated by html.scx-theme-{id}. Rounding: html.scx-radius-{id}.
+ * Default is popup-only chrome; SoundCloud leaves Default as no override.
+ * With scx-native-dark, Default chrome follows SoundCloud body.theme-dark.
+ * --scx-waveform-filter / --scx-waveform-filter-text tint canvas waveforms
+ * (stock orange → accent / text) when hero waveform style is set.
+ */
+
+:root,
+html.scx-theme-default {
+  --scx-background: #f2f2f2;
+  --scx-surface: #ffffff;
+  --scx-surface-raised: #f7f7f7;
+  --scx-border: #e5e5e5;
+  --scx-text: #121212;
+  --scx-text-muted: #666666;
+  --scx-accent: #ff5500;
+  --scx-link: #ff5500;
+  --scx-focus: #ff5500;
+  --scx-shadow: 0 8px 24px rgb(0 0 0 / 12%);
+  --scx-surface-rgb: 255, 255, 255;
+  --scx-highlight-rgb: 247, 247, 247;
+  --scx-primary-rgb: 18, 18, 18;
+  --scx-secondary-rgb: 102, 102, 102;
+  --scx-special-rgb: 255, 85, 0;
+  --scx-link-rgb: 255, 85, 0;
+  --scx-waveform-filter: none;
+  --scx-waveform-filter-text: none;
+  --scx-radius-small: 6px;
+  --scx-radius-medium: 10px;
+  --scx-radius-large: 14px;
+  --scx-radius-play: 10px;
+}
+
+/* Default + SoundCloud dark — stock SC dark, not Midnight/OLED */
+html.scx-theme-default.scx-native-dark {
+  --scx-background: #111111;
+  --scx-surface: #181818;
+  --scx-surface-raised: #222222;
+  --scx-border: #333333;
+  --scx-text: #f2f2f2;
+  --scx-text-muted: #999999;
+  --scx-accent: #ff5500;
+  --scx-link: #ff5500;
+  --scx-focus: #ff5500;
+  --scx-shadow: 0 8px 24px rgb(0 0 0 / 45%);
+  --scx-surface-rgb: 24, 24, 24;
+  --scx-highlight-rgb: 34, 34, 34;
+  --scx-primary-rgb: 242, 242, 242;
+  --scx-secondary-rgb: 153, 153, 153;
+  --scx-special-rgb: 255, 85, 0;
+  --scx-link-rgb: 255, 85, 0;
+  --scx-waveform-filter: none;
+  --scx-waveform-filter-text: none;
+}
+
+/* Midnight — THEME.md palette */
+html.scx-theme-midnight {
+  --scx-background: #0b0d12;
+  --scx-surface: #141821;
+  --scx-surface-raised: #1c2230;
+  --scx-border: #30394a;
+  --scx-text: #f5f7fb;
+  --scx-text-muted: #a7b0c0;
+  --scx-accent: #ff5a1f;
+  --scx-link: #8ab4ff;
+  --scx-focus: #82aaff;
+  --scx-shadow: 0 12px 32px rgb(0 0 0 / 35%);
+  --scx-surface-rgb: 20, 24, 33;
+  --scx-highlight-rgb: 28, 34, 48;
+  --scx-primary-rgb: 245, 247, 251;
+  --scx-secondary-rgb: 167, 176, 192;
+  --scx-special-rgb: 255, 90, 31;
+  --scx-link-rgb: 138, 180, 255;
+  --scx-waveform-filter: none;
+  --scx-waveform-filter-text: hue-rotate(200deg) saturate(0.43) brightness(1.95);
+}
+
+/* OLED — near-black surfaces */
+html.scx-theme-oled {
+  --scx-background: #000000;
+  --scx-surface: #0a0a0a;
+  --scx-surface-raised: #141414;
+  --scx-border: #2a2a2a;
+  --scx-text: #f5f7fb;
+  --scx-text-muted: #a0a0a0;
+  --scx-accent: #ff5a1f;
+  --scx-link: #8ab4ff;
+  --scx-focus: #82aaff;
+  --scx-shadow: 0 12px 32px rgb(0 0 0 / 55%);
+  --scx-surface-rgb: 10, 10, 10;
+  --scx-highlight-rgb: 20, 20, 20;
+  --scx-primary-rgb: 245, 247, 251;
+  --scx-secondary-rgb: 160, 160, 160;
+  --scx-special-rgb: 255, 90, 31;
+  --scx-link-rgb: 138, 180, 255;
+  --scx-waveform-filter: none;
+  --scx-waveform-filter-text: hue-rotate(200deg) saturate(0.43) brightness(1.95);
+}
+
+/* Matrix — tweakcn Terminal (cmll14cgf000204ky5ms2fdgj) */
+html.scx-theme-matrix {
+  --scx-background: #000000;
+  --scx-surface: #050505;
+  --scx-surface-raised: #001a00;
+  --scx-border: #003b00;
+  --scx-text: #00bb2f;
+  --scx-text-muted: #007a0e;
+  --scx-accent: #00ff41;
+  --scx-link: #00ff41;
+  --scx-focus: #00ff41;
+  --scx-shadow: 0 0 24px rgb(0 255 65 / 18%);
+  --scx-surface-rgb: 5, 5, 5;
+  --scx-highlight-rgb: 0, 26, 0;
+  --scx-primary-rgb: 0, 255, 65;
+  --scx-secondary-rgb: 0, 143, 17;
+  --scx-special-rgb: 0, 255, 65;
+  --scx-link-rgb: 0, 255, 65;
+  --scx-waveform-filter: hue-rotate(115deg) saturate(1) brightness(1);
+  --scx-waveform-filter-text: hue-rotate(115deg) saturate(1) brightness(0.73);
+}
+
+/* Fallout — tweakcn Fallout (cmoqms5x8000504lbhwlu5snm) */
+html.scx-theme-fallout {
+  --scx-background: #050505;
+  --scx-surface: #121212;
+  --scx-surface-raised: #1a1400;
+  --scx-border: #665200;
+  --scx-text: #ffe100;
+  --scx-text-muted: #8e6a00;
+  --scx-accent: #ffc14f;
+  --scx-link: #ffa600;
+  --scx-focus: #ffa600;
+  --scx-shadow: 0 0 24px rgb(255 204 0 / 16%);
+  --scx-surface-rgb: 18, 18, 18;
+  --scx-highlight-rgb: 26, 20, 0;
+  --scx-primary-rgb: 255, 204, 0;
+  --scx-secondary-rgb: 204, 153, 0;
+  --scx-special-rgb: 255, 204, 0;
+  --scx-link-rgb: 255, 204, 0;
+  --scx-waveform-filter: hue-rotate(19deg) saturate(1) brightness(1.31);
+  --scx-waveform-filter-text: hue-rotate(33deg) saturate(1) brightness(1);
+}
+
+/* Cyberpunk — tweakcn community 赛博朋克 (tags=cyberpunk) */
+html.scx-theme-cyberpunk {
+  --scx-background: #050505;
+  --scx-surface: #0d0d0d;
+  --scx-surface-raised: #1a1a1a;
+  --scx-border: #3d2060;
+  --scx-text: #00ff9f;
+  --scx-text-muted: #00a86b;
+  --scx-accent: #bc13fe;
+  --scx-link: #00b8ff;
+  --scx-focus: #bc13fe;
+  --scx-shadow: 0 0 24px rgb(188 19 254 / 22%);
+  --scx-surface-rgb: 13, 13, 13;
+  --scx-highlight-rgb: 26, 26, 26;
+  --scx-primary-rgb: 0, 255, 159;
+  --scx-secondary-rgb: 0, 168, 107;
+  --scx-special-rgb: 188, 19, 254;
+  --scx-link-rgb: 0, 184, 255;
+  --scx-waveform-filter: hue-rotate(263deg) saturate(0.99) brightness(1.07);
+  --scx-waveform-filter-text: hue-rotate(137deg) saturate(1) brightness(1);
+}
+
+/* Purple — tweakcn Dramatic Purple (community tags=midnight) */
+html.scx-theme-purple {
+  --scx-background: #0f071e;
+  --scx-surface: #1a0b2e;
+  --scx-surface-raised: #2e1065;
+  --scx-border: #4c1d95;
+  --scx-text: #faf5ff;
+  --scx-text-muted: #685b9c;
+  --scx-accent: #bba5ff;
+  --scx-link: #c4b5fd;
+  --scx-focus: #a78bfa;
+  --scx-shadow: 0 12px 32px rgb(76 29 149 / 35%);
+  --scx-surface-rgb: 26, 11, 46;
+  --scx-highlight-rgb: 46, 16, 101;
+  --scx-primary-rgb: 250, 245, 255;
+  --scx-secondary-rgb: 196, 181, 253;
+  --scx-special-rgb: 167, 139, 250;
+  --scx-link-rgb: 196, 181, 253;
+  --scx-waveform-filter: hue-rotate(235deg) saturate(1) brightness(1.65);
+  --scx-waveform-filter-text: hue-rotate(250deg) saturate(1) brightness(1.96);
+}
+
+/* Slate — cooler blue-gray surfaces */
+html.scx-theme-slate {
+  --scx-background: #0e1218;
+  --scx-surface: #161c26;
+  --scx-surface-raised: #1e2734;
+  --scx-border: #2e3a4c;
+  --scx-text: #e8eef6;
+  --scx-text-muted: #9aa8bc;
+  --scx-accent: #ff5a1f;
+  --scx-link: #8ab4ff;
+  --scx-focus: #82aaff;
+  --scx-shadow: 0 12px 32px rgb(0 0 0 / 35%);
+  --scx-surface-rgb: 22, 28, 38;
+  --scx-highlight-rgb: 30, 39, 52;
+  --scx-primary-rgb: 232, 238, 246;
+  --scx-secondary-rgb: 154, 168, 188;
+  --scx-special-rgb: 255, 90, 31;
+  --scx-link-rgb: 138, 180, 255;
+  --scx-waveform-filter: none;
+  --scx-waveform-filter-text: hue-rotate(194deg) saturate(0.44) brightness(1.87);
+}
+
+/* Minimal — tweakcn Minimal Neutral (cmho4nr9l000h04l1gu419ckw) */
+html.scx-theme-minimal {
+  --scx-background: #171717;
+  --scx-surface: #0e0e0e;
+  --scx-surface-raised: #262626;
+  --scx-border: #262626;
+  --scx-text: #fafafa;
+  --scx-text-muted: #a1a1a1;
+  --scx-accent: #f5f5f5;
+  --scx-link: #e5e5e5;
+  --scx-focus: #737373;
+  --scx-shadow: 0 12px 32px rgb(0 0 0 / 40%);
+  --scx-surface-rgb: 14, 14, 14;
+  --scx-highlight-rgb: 38, 38, 38;
+  --scx-primary-rgb: 250, 250, 250;
+  --scx-secondary-rgb: 161, 161, 161;
+  --scx-special-rgb: 229, 229, 229;
+  --scx-link-rgb: 229, 229, 229;
+  --scx-waveform-filter: none;
+  --scx-waveform-filter-text: none;
+}
+
+/* Frost — tweakcn Apple Liquid Glass (cmr2flrsp000304ih46yj4y1b) */
+html.scx-theme-frost {
+  --scx-background: #090b0f;
+  --scx-surface: #13161b;
+  --scx-surface-raised: #1a1d22;
+  --scx-border: #26292e;
+  --scx-text: #f0f2f4;
+  --scx-text-muted: #8f9aa4;
+  --scx-accent: #3a8cff;
+  --scx-link: #a5d0ff;
+  --scx-focus: #3a8cff;
+  --scx-shadow: 0 4px 40px rgb(0 0 0 / 45%);
+  --scx-surface-rgb: 19, 22, 27;
+  --scx-highlight-rgb: 26, 29, 34;
+  --scx-primary-rgb: 240, 242, 244;
+  --scx-secondary-rgb: 143, 154, 164;
+  --scx-special-rgb: 58, 140, 255;
+  --scx-link-rgb: 165, 208, 255;
+  --scx-waveform-filter: hue-rotate(195deg) saturate(1) brightness(1.23);
+  --scx-waveform-filter-text: hue-rotate(190deg) saturate(0.15) brightness(1.9);
+}
+
+/* Tide — tweakcn Teal Hue (cmm5996cv000004l266hbf4mr) */
+html.scx-theme-tide {
+  --scx-background: #050f0f;
+  --scx-surface: #0a1a1a;
+  --scx-surface-raised: #173336;
+  --scx-border: #203c3c;
+  --scx-text: #f3f7f6;
+  --scx-text-muted: #abbab8;
+  --scx-accent: #0df2d0;
+  --scx-link: #30c9e8;
+  --scx-focus: #0df2d0;
+  --scx-shadow: 0 10px 25px rgb(0 0 0 / 40%);
+  --scx-surface-rgb: 10, 26, 26;
+  --scx-highlight-rgb: 23, 51, 54;
+  --scx-primary-rgb: 243, 247, 246;
+  --scx-secondary-rgb: 171, 186, 184;
+  --scx-special-rgb: 13, 242, 208;
+  --scx-link-rgb: 48, 201, 232;
+  --scx-waveform-filter: hue-rotate(151deg) saturate(0.9) brightness(1);
+  --scx-waveform-filter-text: hue-rotate(145deg) saturate(0.2) brightness(1.92);
+}
+
+/* Grove — tweakcn Spotify (cmta2ef4d000004jpd7fed7le) */
+html.scx-theme-grove {
+  --scx-background: #121212;
+  --scx-surface: #181818;
+  --scx-surface-raised: #282828;
+  --scx-border: #282828;
+  --scx-text: #ffffff;
+  --scx-text-muted: #b3b3b3;
+  --scx-accent: #1db954;
+  --scx-link: #1ed760;
+  --scx-focus: #1db954;
+  --scx-shadow: 0 10px 20px rgb(0 0 0 / 50%);
+  --scx-surface-rgb: 24, 24, 24;
+  --scx-highlight-rgb: 40, 40, 40;
+  --scx-primary-rgb: 255, 255, 255;
+  --scx-secondary-rgb: 179, 179, 179;
+  --scx-special-rgb: 29, 185, 84;
+  --scx-link-rgb: 30, 215, 96;
+  --scx-waveform-filter: hue-rotate(121deg) saturate(0.73) brightness(0.84);
+  --scx-waveform-filter-text: none;
+}
+
+/* Blush — tweakcn Mimi (cmp5lo2aw000304l5fdvdgwa5) */
+html.scx-theme-blush {
+  --scx-background: #12242e;
+  --scx-surface: #1c2e38;
+  --scx-surface-raised: #20333d;
+  --scx-border: #324859;
+  --scx-text: #f3e3ea;
+  --scx-text-muted: #e4a2b1;
+  --scx-accent: #fbe2a7;
+  --scx-link: #e4a2b1;
+  --scx-focus: #50afb6;
+  --scx-shadow: 3px 3px 0 #324859;
+  --scx-surface-rgb: 28, 46, 56;
+  --scx-highlight-rgb: 32, 51, 61;
+  --scx-primary-rgb: 243, 227, 234;
+  --scx-secondary-rgb: 228, 162, 177;
+  --scx-special-rgb: 251, 226, 167;
+  --scx-link-rgb: 228, 162, 177;
+  --scx-waveform-filter: hue-rotate(22deg) saturate(0.91) brightness(1.64);
+  --scx-waveform-filter-text: hue-rotate(314deg) saturate(0.4) brightness(1.84);
+}
+
+/* Blood — red-on-black (from tweakcn Life-Invader cmsq8hzn6000004jw7c68go2f) */
+html.scx-theme-blood {
+  --scx-background: #060606;
+  --scx-surface: #0b0b0c;
+  --scx-surface-raised: #131416;
+  --scx-border: #27292d;
+  --scx-text: #ff2b2b;
+  --scx-text-muted: #a23232;
+  --scx-accent: #f60000;
+  --scx-link: #ff2b2b;
+  --scx-focus: #ff2b2b;
+  --scx-shadow: 0 0 19px rgb(219 0 0 / 40%);
+  --scx-surface-rgb: 11, 11, 12;
+  --scx-highlight-rgb: 19, 20, 22;
+  --scx-primary-rgb: 255, 43, 43;
+  --scx-secondary-rgb: 163, 38, 38;
+  --scx-special-rgb: 219, 0, 0;
+  --scx-link-rgb: 255, 43, 43;
+  --scx-waveform-filter: hue-rotate(-20deg) saturate(1) brightness(0.96);
+  --scx-waveform-filter-text: hue-rotate(-20deg) saturate(1) brightness(1.17);
+}
+
+/* Trachyte Capricorn — blackened stone, dried rose, bone text (Sakyuu) */
+html.scx-theme-trachyte-capricorn {
+  --scx-background: #09090b;
+  --scx-surface: #131316;
+  --scx-surface-raised: #1b1b20;
+  --scx-border: #2a2a30;
+  --scx-text: #ece9e4;
+  --scx-text-muted: #85838a;
+  --scx-accent: #cc2a57;
+  --scx-link: #8fb4d0;
+  --scx-focus: #cc2a57;
+  --scx-shadow: 0 12px 32px rgb(204 42 87 / 28%);
+  --scx-surface-rgb: 19, 19, 22;
+  --scx-highlight-rgb: 27, 27, 32;
+  --scx-primary-rgb: 236, 233, 228;
+  --scx-secondary-rgb: 133, 131, 138;
+  --scx-special-rgb: 204, 42, 87;
+  --scx-link-rgb: 143, 180, 208;
+  --scx-waveform-filter: hue-rotate(329deg) saturate(0.8) brightness(0.92);
+  --scx-waveform-filter-text: hue-rotate(329deg) saturate(0.8) brightness(1.05);
+}
+
+/* Digital Parasite — neon rose and green on deep navy-black (Sakyuu) */
+html.scx-theme-digital-parasite {
+  --scx-background: #0a0a12;
+  --scx-surface: #12121f;
+  --scx-surface-raised: #1a1a2e;
+  --scx-border: #2a2a3f;
+  --scx-text: #e8e6f0;
+  --scx-text-muted: #6b6880;
+  --scx-accent: #ff2d7a;
+  --scx-link: #00e5ff;
+  --scx-focus: #ff2d7a;
+  --scx-shadow: 0 12px 32px rgb(255 45 122 / 28%);
+  --scx-surface-rgb: 18, 18, 31;
+  --scx-highlight-rgb: 26, 26, 46;
+  --scx-primary-rgb: 232, 230, 240;
+  --scx-secondary-rgb: 107, 104, 128;
+  --scx-special-rgb: 255, 45, 122;
+  --scx-link-rgb: 0, 229, 255;
+  --scx-waveform-filter: hue-rotate(324deg) saturate(1) brightness(1.1);
+  --scx-waveform-filter-text: hue-rotate(324deg) saturate(1) brightness(1.25);
+}
+
+/* Carbon — cool graphite + ice blue */
+html.scx-theme-carbon {
+  --scx-background: #121417;
+  --scx-surface: #1a1d22;
+  --scx-surface-raised: #2f3237;
+  --scx-border: #686c73;
+  --scx-text: #e8eef6;
+  --scx-text-muted: #8e9298;
+  --scx-accent: #8ab4ff;
+  --scx-link: #8ab4ff;
+  --scx-focus: #8ab4ff;
+  --scx-shadow: 0 12px 32px rgb(0 0 0 / 35%);
+  --scx-surface-rgb: 26, 29, 34;
+  --scx-highlight-rgb: 47, 50, 55;
+  --scx-primary-rgb: 232, 238, 246;
+  --scx-secondary-rgb: 142, 146, 152;
+  --scx-special-rgb: 138, 180, 255;
+  --scx-link-rgb: 138, 180, 255;
+  --scx-waveform-filter: hue-rotate(198deg) saturate(1) brightness(1.54);
+  --scx-waveform-filter-text: hue-rotate(194deg) saturate(0.44) brightness(1.87);
+}
+
+/* Espresso — warm brown café */
+html.scx-theme-espresso {
+  --scx-background: #1a1412;
+  --scx-surface: #241c18;
+  --scx-surface-raised: #39312c;
+  --scx-border: #736b64;
+  --scx-text: #f5ebe0;
+  --scx-text-muted: #999189;
+  --scx-accent: #d4a574;
+  --scx-link: #93b2ee;
+  --scx-focus: #99b1e3;
+  --scx-shadow: 0 12px 32px rgb(0 0 0 / 35%);
+  --scx-surface-rgb: 36, 28, 24;
+  --scx-highlight-rgb: 57, 49, 44;
+  --scx-primary-rgb: 245, 235, 224;
+  --scx-secondary-rgb: 153, 145, 137;
+  --scx-special-rgb: 212, 165, 116;
+  --scx-link-rgb: 147, 178, 238;
+  --scx-waveform-filter: hue-rotate(11deg) saturate(0.53) brightness(1.29);
+  --scx-waveform-filter-text: hue-rotate(11deg) saturate(0.51) brightness(1.84);
+}
+
+/* Azure — deep navy + electric blue */
+html.scx-theme-azure {
+  --scx-background: #061018;
+  --scx-surface: #0b1a28;
+  --scx-surface-raised: #21303e;
+  --scx-border: #5f6c7a;
+  --scx-text: #e8f1ff;
+  --scx-text-muted: #89939e;
+  --scx-accent: #3d8bfd;
+  --scx-link: #81afff;
+  --scx-focus: #7bacff;
+  --scx-shadow: 0 12px 32px rgb(0 0 0 / 35%);
+  --scx-surface-rgb: 11, 26, 40;
+  --scx-highlight-rgb: 33, 48, 62;
+  --scx-primary-rgb: 232, 241, 255;
+  --scx-secondary-rgb: 137, 147, 158;
+  --scx-special-rgb: 61, 139, 253;
+  --scx-link-rgb: 129, 175, 255;
+  --scx-waveform-filter: hue-rotate(196deg) saturate(0.98) brightness(1.23);
+  --scx-waveform-filter-text: hue-rotate(197deg) saturate(1) brightness(1.91);
+}
+
+/* Flamingo — hot pink neon */
+html.scx-theme-flamingo {
+  --scx-background: #140810;
+  --scx-surface: #1f0e18;
+  --scx-surface-raised: #35242e;
+  --scx-border: #74616c;
+  --scx-text: #ffe8f4;
+  --scx-text-muted: #9c8a94;
+  --scx-accent: #ff4fa3;
+  --scx-link: #98a8f4;
+  --scx-focus: #a1a0ed;
+  --scx-shadow: 0 12px 32px rgb(0 0 0 / 35%);
+  --scx-surface-rgb: 31, 14, 24;
+  --scx-highlight-rgb: 53, 36, 46;
+  --scx-primary-rgb: 255, 232, 244;
+  --scx-secondary-rgb: 156, 138, 148;
+  --scx-special-rgb: 255, 79, 163;
+  --scx-link-rgb: 152, 168, 244;
+  --scx-waveform-filter: hue-rotate(311deg) saturate(1) brightness(1.31);
+  --scx-waveform-filter-text: hue-rotate(309deg) saturate(1) brightness(1.91);
+}
+
+/* Noir — high-contrast B&W (links stay neutral like Minimal) */
+html.scx-theme-noir {
+  --scx-background: #0a0a0a;
+  --scx-surface: #141414;
+  --scx-surface-raised: #2b2b2b;
+  --scx-border: #6b6b6b;
+  --scx-text: #fafafa;
+  --scx-text-muted: #959595;
+  --scx-accent: #fafafa;
+  --scx-link: #e5e5e5;
+  --scx-focus: #a3a3a3;
+  --scx-shadow: 0 12px 32px rgb(0 0 0 / 35%);
+  --scx-surface-rgb: 20, 20, 20;
+  --scx-highlight-rgb: 43, 43, 43;
+  --scx-primary-rgb: 250, 250, 250;
+  --scx-secondary-rgb: 149, 149, 149;
+  --scx-special-rgb: 250, 250, 250;
+  --scx-link-rgb: 229, 229, 229;
+  --scx-waveform-filter: none;
+  --scx-waveform-filter-text: none;
+}
+
+/* Sand — warm stone / desert night */
+html.scx-theme-sand {
+  --scx-background: #1c1917;
+  --scx-surface: #292524;
+  --scx-surface-raised: #3d3938;
+  --scx-border: #77726e;
+  --scx-text: #f5f0e8;
+  --scx-text-muted: #9a9690;
+  --scx-accent: #e7b56c;
+  --scx-link: #95b4ed;
+  --scx-focus: #9db4e2;
+  --scx-shadow: 0 12px 32px rgb(0 0 0 / 35%);
+  --scx-surface-rgb: 41, 37, 36;
+  --scx-highlight-rgb: 61, 57, 56;
+  --scx-primary-rgb: 245, 240, 232;
+  --scx-secondary-rgb: 154, 150, 144;
+  --scx-special-rgb: 231, 181, 108;
+  --scx-link-rgb: 149, 180, 237;
+  --scx-waveform-filter: hue-rotate(16deg) saturate(0.72) brightness(1.33);
+  --scx-waveform-filter-text: hue-rotate(17deg) saturate(0.39) brightness(1.87);
+}
+
+/* Blurple — Discord-inspired */
+html.scx-theme-blurple {
+  --scx-background: #1e1f22;
+  --scx-surface: #2b2d31;
+  --scx-surface-raised: #3f4145;
+  --scx-border: #77787b;
+  --scx-text: #f2f3f5;
+  --scx-text-muted: #999a9c;
+  --scx-accent: #5865f2;
+  --scx-link: #84abfd;
+  --scx-focus: #80a4fc;
+  --scx-shadow: 0 12px 32px rgb(0 0 0 / 35%);
+  --scx-surface-rgb: 43, 45, 49;
+  --scx-highlight-rgb: 63, 65, 69;
+  --scx-primary-rgb: 242, 243, 245;
+  --scx-secondary-rgb: 153, 154, 156;
+  --scx-special-rgb: 88, 101, 242;
+  --scx-link-rgb: 132, 171, 253;
+  --scx-waveform-filter: hue-rotate(215deg) saturate(0.86) brightness(1.29);
+  --scx-waveform-filter-text: hue-rotate(200deg) saturate(0.13) brightness(1.91);
+}
+
+/* Vinyl — YouTube Music-inspired */
+html.scx-theme-vinyl {
+  --scx-background: #0f0f0f;
+  --scx-surface: #1a1a1a;
+  --scx-surface-raised: #313131;
+  --scx-border: #717171;
+  --scx-text: #ffffff;
+  --scx-text-muted: #9a9a9a;
+  --scx-accent: #ff0033;
+  --scx-link: #989ee7;
+  --scx-focus: #a190d6;
+  --scx-shadow: 0 12px 32px rgb(0 0 0 / 35%);
+  --scx-surface-rgb: 26, 26, 26;
+  --scx-highlight-rgb: 49, 49, 49;
+  --scx-primary-rgb: 255, 255, 255;
+  --scx-secondary-rgb: 154, 154, 154;
+  --scx-special-rgb: 255, 0, 51;
+  --scx-link-rgb: 152, 158, 231;
+  --scx-waveform-filter: hue-rotate(328deg) saturate(1) brightness(1);
+  --scx-waveform-filter-text: none;
+}
+
+/* Harbor — Bandcamp-inspired */
+html.scx-theme-harbor {
+  --scx-background: #0d1110;
+  --scx-surface: #161c1a;
+  --scx-surface-raised: #2b3230;
+  --scx-border: #666e6c;
+  --scx-text: #e8f4f3;
+  --scx-text-muted: #8c9594;
+  --scx-accent: #1da09a;
+  --scx-link: #7db2f3;
+  --scx-focus: #74b0eb;
+  --scx-shadow: 0 12px 32px rgb(0 0 0 / 35%);
+  --scx-surface-rgb: 22, 28, 26;
+  --scx-highlight-rgb: 43, 50, 48;
+  --scx-primary-rgb: 232, 244, 243;
+  --scx-secondary-rgb: 140, 149, 148;
+  --scx-special-rgb: 29, 160, 154;
+  --scx-link-rgb: 125, 178, 243;
+  --scx-waveform-filter: hue-rotate(157deg) saturate(0.69) brightness(0.74);
+  --scx-waveform-filter-text: hue-rotate(155deg) saturate(0.35) brightness(1.87);
+}
+
+/* Rounding scale — independent of color themes. Artwork uses medium
+ * (never 50%); play uses --scx-radius-play (50% at xlarge only). */
+html.scx-radius-none {
+  --scx-radius-small: 0;
+  --scx-radius-medium: 0;
+  --scx-radius-large: 0;
+  --scx-radius-play: 0;
+}
+
+html.scx-radius-small {
+  --scx-radius-small: 4px;
+  --scx-radius-medium: 4px;
+  --scx-radius-large: 8px;
+  --scx-radius-play: 6px;
+}
+
+html.scx-radius-medium {
+  --scx-radius-small: 6px;
+  --scx-radius-medium: 10px;
+  --scx-radius-large: 14px;
+  --scx-radius-play: 10px;
+}
+
+html.scx-radius-large {
+  --scx-radius-small: 10px;
+  --scx-radius-medium: 16px;
+  --scx-radius-large: 20px;
+  --scx-radius-play: 16px;
+}
+
+html.scx-radius-xlarge {
+  --scx-radius-small: 12px;
+  --scx-radius-medium: 22px;
+  --scx-radius-large: 28px;
+  --scx-radius-play: 50%;
+}

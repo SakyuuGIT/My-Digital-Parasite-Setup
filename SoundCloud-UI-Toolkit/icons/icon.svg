@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <!-- SoundCloud UI Toolkit — dark plate + staggered orange bars -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#0b0d12"/>
+  <rect x="24" y="30" width="80" height="18" rx="9" fill="#ff5a1f"/>
+  <rect x="36" y="55" width="56" height="18" rx="9" fill="#ff5a1f"/>
+  <rect x="28" y="80" width="72" height="18" rx="9" fill="#ff5a1f"/>
+</svg>

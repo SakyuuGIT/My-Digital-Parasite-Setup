@@ -1,3 +1,22 @@
+<div align="center">
+
+<img src="docs/assets/preview.png" alt="Digital Parasite preview" width="860">
+
+<br><br>
+
+<a href="https://sakyuugit.github.io/My-Digital-Parasite-Setup/"><img src="docs/assets/badges/site.svg" alt="Open the site"></a>
+<img src="docs/assets/badges/apps.svg" alt="themed apps">
+<br>
+<img src="docs/assets/badges/corners.svg" alt="corners: square">
+<img src="docs/assets/badges/palette.svg" alt="palette: 9 tokens">
+<br><br>
+<img src="docs/assets/badges/license.svg" alt="license MIT">
+<img src="docs/assets/badges/platform.svg" alt="platform Windows 11">
+<img src="docs/assets/badges/privacy.svg" alt="tracking none">
+<img src="docs/assets/badges/readme.svg" alt="per-app README">
+
+</div>
+
 # My Digital Parasite Setup
 
 A collection of themes and configuration files for my Windows environment, built around the **Digital Parasite** color palette — the theme of **Capri**, the engram from *Cyberpunk: Edgerunners 2*.
@@ -30,6 +49,7 @@ A collection of themes and configuration files for my Windows environment, built
 | 🎮 [Steam](./Steam) | Steam client theme (Millennium) | `Steam.css` |
 | 🧑‍💻 [Visual Studio Code](./VS-code) | VS Code color customizations | `settings.json` |
 | 🔤 [Font Wizard](./Font-Wizard) | System font manager + JetBrains Mono Nerd Font | `fonts/` |
+| 🎵 [SoundCloud UI Toolkit](./SoundCloud-UI-Toolkit) | Extension fork with Digital Parasite and Trachyte Capricorn colour presets | see its README |
 
 ## Preview
 
@@ -70,6 +90,7 @@ Some themes load stylesheets or other resources from their upstream projects, so
 - **Chrome / Edge:** Browser theme via Manifest V3 theme API.
 - **Zen Browser:** Browser theme via userChrome.css (square UI, Digital Parasite palette).
 - **Firefox:** WebExtension theme + userChrome.css (square UI, Digital Parasite palette).
+- **SoundCloud UI Toolkit:** [slnnzmtl/soundcloud-ui-toolkit](https://github.com/slnnzmtl/soundcloud-ui-toolkit) (MIT), two colour presets added.
 - **Visual Studio Code:** [Official website](https://code.visualstudio.com/)
 - **Font Wizard:** [karnyadavdev/FontWizard](https://github.com/karnyadavdev/FontWizard) — system font manager
 - **JetBrains Mono Nerd Font:** [JetBrains](https://github.com/JetBrains/JetBrainsMono) + [nerd-fonts](https://github.com/ryanoasis/nerd-fonts)

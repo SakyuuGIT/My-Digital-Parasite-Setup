@@ -1,0 +1,386 @@
+/*
+ * SoundCloud UI Toolkit
+ *
+ * Active layout tweaks only. Master switch is html.scx-enabled — every
+ * override also requires it so Enabled off restores stock SoundCloud.
+ * Features: scx-full-width, scx-enlarged-queue, scx-hide-artist-tools,
+ * scx-hide-avatar-placeholder, scx-hero-bg-*. Button chrome lives in themes.css.
+ */
+
+/* Tiny scrollbars — size always; dark color when enabled without a theme.
+ * Themed pages override color in themes.css (html.scx-enabled.scx-theme). */
+html.scx-enabled {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(255 255 255 / 28%) transparent;
+}
+
+html.scx-enabled * {
+  scrollbar-width: thin;
+}
+
+html.scx-enabled div.MuiCardContent-root .MuiListItem-gutters > div {
+  backdrop-filter: blur(0px) !important;
+}
+
+/* Hero background styles — html.scx-hero-bg-{accent|text|transparent|cover} */
+@property --scx-hero-cover {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: transparent;
+}
+
+html.scx-enabled.scx-hero-bg-accent,
+html.scx-enabled.scx-hero-bg-text,
+html.scx-enabled.scx-hero-bg-cover,
+html.scx-enabled.scx-hero-bg-transparent {
+  --scx-hero-backdrop-blur: 14px;
+  --scx-hero-bg-transition: 0s ease;
+}
+
+html.scx-enabled.scx-hero-bg-accent {
+  --scx-hero-mix: color-mix(in srgb, var(--scx-accent) 50%, transparent);
+}
+
+html.scx-enabled.scx-hero-bg-text {
+  --scx-hero-mix: color-mix(in srgb, var(--scx-text) 50%, transparent);
+}
+
+html.scx-enabled.scx-hero-bg-cover {
+  --scx-hero-cover: transparent;
+  --scx-hero-mix: color-mix(in srgb, var(--scx-hero-cover) 50%, transparent);
+  transition: --scx-hero-cover var(--scx-hero-bg-transition);
+}
+
+html.scx-enabled.scx-hero-bg-accent .profileHeaderBackground,
+html.scx-enabled.scx-hero-bg-text .profileHeaderBackground,
+html.scx-enabled.scx-hero-bg-cover .profileHeaderBackground,
+html.scx-enabled.scx-hero-bg-transparent .profileHeaderBackground {
+  background: transparent !important;
+}
+
+/*
+ * Player iframe: two stacked Track header sections — tint the info band (first),
+ * leave the artwork band (second sibling) clear. Do not use :has(img); the info
+ * band includes icon <img> nodes and would miss the gradient otherwise.
+ */
+html.scx-enabled:is(.scx-hero-bg-accent, .scx-hero-bg-text, .scx-hero-bg-cover)
+  section[aria-label="Track header"]:not(
+    section[aria-label="Track header"] + section[aria-label="Track header"]
+  ) {
+  background: linear-gradient(
+    to top,
+    transparent,
+    transparent,
+    var(--scx-hero-mix),
+    var(--scx-hero-mix)
+  ) !important;
+  backdrop-filter: blur(var(--scx-hero-backdrop-blur));
+  -webkit-backdrop-filter: blur(var(--scx-hero-backdrop-blur));
+  transition: background var(--scx-hero-bg-transition);
+}
+
+html.scx-enabled:is(.scx-hero-bg-accent, .scx-hero-bg-text, .scx-hero-bg-cover)
+  section[aria-label="Track header"]:not(
+    section[aria-label="Track header"] + section[aria-label="Track header"]
+  )
+  > :is(.MuiStack-root, .MuiBox-root) {
+  background-color: transparent !important;
+}
+
+html.scx-enabled:is(.scx-hero-bg-accent, .scx-hero-bg-text, .scx-hero-bg-cover)
+  section[aria-label="Track header"]
+  + section[aria-label="Track header"] {
+  background: transparent !important;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+/* Hide profile avatar placeholders — html.scx-enabled.scx-hide-avatar-placeholder
+ * Placeholder and uploaded avatars share sc-artwork-placeholder-*.
+ * A real image is the same node with an inline background-image. */
+html.scx-enabled.scx-hide-avatar-placeholder
+  .profileHeaderInfo__avatar:not(:has([style*="background-image"])) {
+  display: none !important;
+}
+
+html.scx-enabled.scx-full-width #main {
+  padding: 1rem;
+}
+
+html.scx-enabled.scx-full-width .fullHero {
+  margin: 0;
+}
+
+html.scx-enabled.scx-full-width .l-user-hero {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+html.scx-enabled.scx-hero-bg-accent .backgroundGradient__buffer,
+html.scx-enabled.scx-hero-bg-text .backgroundGradient__buffer,
+html.scx-enabled.scx-hero-bg-cover .backgroundGradient__buffer {
+  background: linear-gradient(
+    to top,
+    transparent,
+    transparent,
+    var(--scx-hero-mix),
+    var(--scx-hero-mix)
+  ) !important;
+  backdrop-filter: blur(var(--scx-hero-backdrop-blur));
+  -webkit-backdrop-filter: blur(var(--scx-hero-backdrop-blur));
+  transition: background var(--scx-hero-bg-transition);
+}
+
+html.scx-enabled.scx-hero-bg-transparent section[aria-label="Track header"],
+html.scx-enabled.scx-hero-bg-transparent .backgroundGradient__buffer {
+  background: transparent !important;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  transition:
+    background var(--scx-hero-bg-transition),
+    backdrop-filter var(--scx-hero-bg-transition),
+    -webkit-backdrop-filter var(--scx-hero-bg-transition);
+}
+
+html.scx-enabled ::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+html.scx-enabled .playbackSoundBadge__actions > .sc-button {
+  background-color: transparent !important;
+}
+
+html.scx-enabled ::-webkit-scrollbar-track,
+html.scx-enabled ::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+html.scx-enabled ::-webkit-scrollbar-thumb {
+  background-color: rgba(137, 137, 137, 0.28);
+  border-radius: 999px;
+}
+
+html.scx-enabled ::-webkit-scrollbar-thumb:hover {
+  background-color: rgb(0 0 0 / 45%);
+}
+
+/* Full width — html.scx-enabled.scx-full-width
+ * Sidebar/hero band tokens; classic listen hero sizing uses 1800px below
+ * while iframe-player.css grid stays at 1200px until intentionally aligned. */
+html.scx-enabled.scx-full-width {
+  --scx-sidebar-width: 420px;
+  --scx-hero-band-height: 484px;
+}
+
+html.scx-enabled.scx-full-width .l-container,
+html.scx-enabled.scx-full-width main#main {
+  width: 100% !important;
+  max-width: 1800px !important;
+}
+
+html.scx-enabled.scx-full-width .l-fixed-top-one-column > .l-top {
+  width: 100% !important;
+  max-width: 1800px !important;
+}
+
+html.scx-enabled.scx-full-width .profileHeader {
+  height: 300px !important;
+}
+
+html.scx-enabled.scx-full-width .profileHeaderBackground__visual {
+  background-size: cover !important;
+}
+
+html.scx-enabled.scx-full-width .dropbar {
+  width: 100% !important;
+  max-width: 1800px !important;
+}
+
+html.scx-enabled.scx-full-width .spotlightUpsellBanner__background {
+  width: 100% !important;
+}
+
+html.scx-enabled.scx-full-width .spotlightUpsellBanner__background .g-flex-row-centered {
+  justify-content: space-between !important;
+}
+
+@media (min-width: 1200px) {
+  html.scx-enabled.scx-full-width .l-fluid-fixed {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) var(--scx-sidebar-width) !important;
+    gap: 20px !important;
+  }
+
+  html.scx-enabled.scx-full-width .fullHero,
+  html.scx-enabled.scx-full-width .fullListenHero {
+    height: var(--scx-hero-band-height) !important;
+    --artwork-40x-size: var(--scx-hero-band-height) !important;
+  }
+
+  html.scx-enabled.scx-full-width .l-hero-fluid-fixed .l-hero-content {
+    padding-right: var(--scx-hero-band-height) !important;
+  }
+
+  html.scx-enabled.scx-full-width .l-hero-fluid-fixed .l-sidebar-right {
+    width: var(--scx-hero-band-height) !important;
+  }
+
+  html.scx-enabled.scx-full-width .l-listen-wrapper .l-about-main {
+    margin-right: var(--scx-hero-band-height) !important;
+  }
+
+  html.scx-enabled.scx-full-width .l-listen-wrapper .l-sidebar-right {
+    width: var(--scx-hero-band-height) !important;
+  }
+
+  html.scx-enabled.scx-full-width .fullHero__foreground .image {
+    --artwork-40x-size: var(--scx-sidebar-width) !important;
+  }
+
+  html.scx-enabled.scx-full-width .fullListenHero .editImage.alwaysShowEditButton {
+    width: var(--scx-sidebar-width) !important;
+    height: var(--scx-sidebar-width) !important;
+    --artwork-40x-size: var(--scx-sidebar-width) !important;
+  }
+
+  html.scx-enabled.scx-full-width .l-fluid-fixed .l-main {
+    min-width: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  html.scx-enabled.scx-full-width .l-fluid-fixed .l-sidebar-right {
+    width: var(--scx-sidebar-width) !important;
+  }
+
+  html.scx-enabled.scx-full-width .l-fluid-fixed .l-sidebar-right .l-fixed {
+    width: var(--scx-sidebar-width) !important;
+  }
+
+  html.scx-enabled.scx-full-width .sound__coverArt {
+    width: 220px !important;
+    height: 220px !important;
+    --artwork-20x-size: 220px;
+  }
+}
+
+@media (min-width: 2000px) {
+  html.scx-enabled.scx-full-width .profileHeader {
+    height: 370px !important;
+  }
+}
+
+/* Player bar: timeline/title 70/30 */
+html.scx-enabled.scx-full-width .playControls__soundBadge,
+html.scx-enabled.scx-full-width .playbackSoundBadge {
+  display: contents !important;
+}
+
+html.scx-enabled.scx-full-width .playControls__timeline {
+  flex: 7 1 0% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+}
+
+html.scx-enabled.scx-full-width .playbackSoundBadge__titleContextContainer {
+  flex: 3 1 0% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+}
+
+html.scx-enabled.scx-full-width .playbackSoundBadge__avatar,
+html.scx-enabled.scx-full-width .playbackSoundBadge__actions {
+  flex: 0 0 auto !important;
+  margin-left: 10px !important;
+}
+
+html.scx-enabled.scx-full-width .sound__coverArt .sc-artwork-20x {
+  width: var(--artwork-20x-size) !important;
+  height: var(--artwork-20x-size) !important;
+}
+
+html.scx-enabled.scx-full-width .sound__body {
+  display: flex !important;
+  align-items: flex-start !important;
+}
+
+html.scx-enabled.scx-full-width .sound__artwork {
+  flex: 0 0 auto !important;
+}
+
+html.scx-enabled.scx-full-width .sound__content {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+
+html.scx-enabled.scx-full-width .collection.m-overview .badgeList__item,
+html.scx-enabled.scx-full-width .playHistory .badgeList__item {
+  width: calc(100% / 6 - 16px) !important;
+}
+
+
+@media screen and (min-width: 1400px) {
+  html.scx-enabled.scx-full-width .tileGallery__sliderPanel:not(:has(.artistConnectItem)) {
+    max-height: 270px !important;
+  }
+}
+
+html.scx-enabled.scx-full-width
+  .tileGallery__sliderPanel:not(:has(.artistConnectItem))
+  .tileGallery__sliderPanelInner {
+  /* max-width: 100% !important; */
+}
+
+/* "View all" overlay — SC uses top: -10px sized for default tiles */
+html.scx-enabled.scx-full-width .readMoreTile__countWrapper {
+  top: 0 !important;
+}
+
+html.scx-enabled.scx-full-width .readMoreTile__count {
+  position: relative !important;
+  top: 140px !important;
+}
+
+/* Enlarged queue — html.scx-enabled.scx-enlarged-queue */
+html.scx-enabled.scx-enlarged-queue .playControls__queue {
+  width: 50vw !important;
+  height: 80vh !important;
+  padding: 0 !important;
+}
+
+html.scx-enabled.scx-enlarged-queue .queue__itemsHeight {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+html.scx-enabled.scx-enlarged-queue .queueItemView__title.sc-truncate:hover {
+  overflow: visible !important;
+  white-space: normal !important;
+  border-radius: 4px !important;
+}
+
+@media (min-height: 1200px) {
+  html.scx-enabled.scx-enlarged-queue .playControls__queue {
+    height: 800px !important;
+    width: 720px !important;
+  }
+}
+
+@media (max-width: 1200px) {
+  html.scx-enabled.scx-enlarged-queue .playControls__queue {
+    width: calc(100% - 16px) !important;
+  }
+}
+
+/* Hide artist tools — html.scx-enabled.scx-hide-artist-tools */
+html.scx-enabled.scx-hide-artist-tools .homeCreditTracker,
+html.scx-enabled.scx-hide-artist-tools .quotaMeterWrapper,
+html.scx-enabled.scx-hide-artist-tools
+  .announcement-wrapper__alert:has(a[href*="checkout.soundcloud.com/artist"]),
+html.scx-enabled.scx-hide-artist-tools
+  .l-user-sidebar-right
+  .sidebarModule:has([src*="credit-tracker"], [href*="credit-tracker"]),
+html.scx-enabled.scx-hide-artist-tools .header__creatorUpsell,
+html.scx-enabled.scx-hide-artist-tools .header__forArtistsButton {
+  display: none !important;
+}

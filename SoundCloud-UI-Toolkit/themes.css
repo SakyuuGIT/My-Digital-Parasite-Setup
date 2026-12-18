@@ -1,0 +1,345 @@
+/*
+ * SoundCloud UI Toolkit — map shared tokens onto SoundCloud CSS variables.
+ *
+ * Palettes and --scx-radius-* live in shared/tokens.css.
+ * Color: gated by html.scx-enabled.scx-theme (palettes via scx-theme-{id}).
+ * Rounding: gated by html.scx-enabled[class*="scx-radius-"] (omit for native).
+ */
+
+/* SoundCloud border-radius tokens — alias shared --scx-radius-* (tokens.css). */
+html.scx-enabled[class*="scx-radius-"] {
+  --borderRadiuses-4: var(--scx-radius-small);
+  --borderRadiuses-8: var(--scx-radius-medium);
+  --borderRadiuses-10: var(--scx-radius-medium);
+}
+
+/* Shared overrides — active whenever any custom theme is selected */
+html.scx-enabled.scx-theme body.theme-light,
+html.scx-enabled.scx-theme body.theme-dark {
+  color-scheme: var(--scx-color-scheme, dark) !important;
+
+  --surface-rgb: var(--scx-surface-rgb) !important;
+  --highlight-rgb: var(--scx-highlight-rgb) !important;
+  --surface-color: var(--scx-surface) !important;
+
+  --background-surface-color: var(--scx-background) !important;
+  --mui-palette-background-paper: var(--surface-color) !important;
+
+  --primary-color: var(--scx-text) !important;
+  --primary-rgb: var(--scx-primary-rgb) !important;
+  --secondary-color: var(--scx-text-muted) !important;
+  --secondary-rgb: var(--scx-secondary-rgb) !important;
+  --font-primary-color: var(--scx-text) !important;
+  --font-secondary-color: var(--scx-text-muted) !important;
+  --font-special-color: var(--scx-accent) !important;
+
+  --special-color: var(--scx-accent) !important;
+  --special-rgb: var(--scx-special-rgb) !important;
+  --toggle-on-body-color: var(--scx-accent) !important;
+  --link-color: var(--scx-link) !important;
+  --link-rgb: var(--scx-link-rgb) !important;
+  --font-link-color: var(--scx-link) !important;
+  --link-standard-color: var(--scx-link) !important;
+  --link-standard-hover-color: var(--scx-link) !important;
+  --link-primary-color: var(--scx-text) !important;
+  --link-secondary-color: var(--scx-text-muted) !important;
+
+  --imageBorder-color: var(--scx-image-border, rgb(255 255 255 / 12%)) !important;
+  --overlay-color: var(--scx-overlay, rgb(0 0 0 / 62%)) !important;
+  --overlay-default-color: var(--scx-overlay-default, rgb(0 0 0 / 62%)) !important;
+
+  --button-primary-background-color: var(--scx-text) !important;
+  --button-primary-font-color: var(--scx-background) !important;
+  --button-primary-selected-background-color: var(--scx-text) !important;
+  --button-primary-selected-font-color: var(--scx-background) !important;
+  --button-secondary-background-color: var(--scx-surface) !important;
+  --button-secondary-font-color: var(--scx-text-muted) !important;
+  --button-secondary-selected-background-color: var(--scx-surface) !important;
+  --button-secondary-selected-font-color: var(--scx-accent) !important;
+  --button-tertiary-background-color: var(--scx-surface) !important;
+  --button-tertiary-font-color: var(--scx-text) !important;
+  --button-tertiary-selected-background-color: var(--scx-surface-raised) !important;
+  --button-tertiary-selected-font-color: var(--scx-accent) !important;
+  --button-special-background-color: var(--scx-accent) !important;
+  --button-focused-box-shadow: 0 0 0 2px var(--scx-focus) inset !important;
+
+  --input-default-background-color: var(--scx-surface-raised) !important;
+  --input-placeholder-background-color: var(--scx-surface-raised) !important;
+  --input-focused-background-color: var(--scx-surface-raised) !important;
+  --input-focused-border-color: var(--scx-focus) !important;
+  --input-default-font-color: var(--scx-text) !important;
+  --input-placeholder-font-color: var(--scx-text-muted) !important;
+
+  --tag-default-background-color: var(--scx-surface-raised) !important;
+  --tag-default-font-color: var(--scx-text) !important;
+}
+
+html.scx-enabled.scx-theme,
+html.scx-enabled.scx-theme body,
+html.scx-enabled.scx-theme #app {
+  background: var(--scx-background) !important;
+}
+
+html.scx-enabled.scx-theme,
+html.scx-enabled.scx-theme * {
+  scrollbar-color: var(--scx-scrollbar, rgb(255 255 255 / 28%)) transparent;
+}
+
+html.scx-enabled.scx-theme ::-webkit-scrollbar-thumb {
+  background-color: var(--scx-scrollbar, rgb(255 255 255 / 28%));
+}
+
+html.scx-enabled.scx-theme ::-webkit-scrollbar-thumb:hover {
+  background-color: var(--scx-scrollbar-hover, rgb(255 255 255 / 45%));
+}
+
+html.scx-enabled.scx-theme body {
+  color: var(--scx-text) !important;
+}
+
+/* Waveform style — one paint token for hero UI + canvas filter mapping. */
+html.scx-enabled.scx-hero-waveform-accent {
+  --scx-waveform-paint: var(--scx-accent);
+  --scx-waveform-canvas-filter: var(--scx-waveform-filter, none);
+}
+
+html.scx-enabled.scx-hero-waveform-text {
+  --scx-waveform-paint: var(--scx-text);
+  --scx-waveform-canvas-filter: var(--scx-waveform-filter-text, none);
+}
+
+/* Listen-hero canvases read --mui-palette-contrast-contrastText (not CSS color). */
+html.scx-enabled.scx-hero-waveform-accent,
+html.scx-enabled.scx-hero-waveform-text {
+  --mui-palette-contrast-contrastText: var(--scx-waveform-paint) !important;
+}
+
+/* Canvas waveforms (listen hero + list cards). Stock paint is orange #f50. */
+html.scx-enabled.scx-hero-waveform-accent .waveform .sceneLayer:not(.waveformCommentsNode),
+html.scx-enabled.scx-hero-waveform-text .waveform .sceneLayer:not(.waveformCommentsNode) {
+  filter: var(--scx-waveform-canvas-filter);
+}
+
+/* Bottom player progress — always theme accent (not Waveform style). */
+html.scx-enabled .playbackTimeline__progressBar,
+html.scx-enabled .playbackTimeline__progressHandle {
+  background-color: var(--scx-accent, #f50) !important;
+}
+
+html.scx-enabled.scx-hero-waveform-accent .fullHero .soundTitle__title,
+html.scx-enabled.scx-hero-waveform-accent .fullHero .soundTitle__title .g-type-shrinkwrap-primary,
+html.scx-enabled.scx-hero-waveform-accent .fullHero .soundTitle__title .g-type-shrinkwrap-inline,
+html.scx-enabled.scx-hero-waveform-text .fullHero .soundTitle__title,
+html.scx-enabled.scx-hero-waveform-text .fullHero .soundTitle__title .g-type-shrinkwrap-primary,
+html.scx-enabled.scx-hero-waveform-text .fullHero .soundTitle__title .g-type-shrinkwrap-inline {
+  color: var(--scx-waveform-paint) !important;
+  --font-primary-color: var(--scx-waveform-paint) !important;
+}
+
+html.scx-enabled.scx-hero-waveform-accent .MuiButton-colorContrast,
+html.scx-enabled.scx-hero-waveform-text .MuiButton-colorContrast {
+  color: var(--scx-waveform-paint) !important;
+}
+
+html.scx-enabled.scx-hero-waveform-accent .MuiButton-colorContrast > svg,
+html.scx-enabled.scx-hero-waveform-accent .MuiButton-colorContrast > svg *,
+html.scx-enabled.scx-hero-waveform-text .MuiButton-colorContrast > svg,
+html.scx-enabled.scx-hero-waveform-text .MuiButton-colorContrast > svg * {
+  fill: var(--scx-waveform-paint) !important;
+}
+
+/* Layout containers stay clear so the page background shows through.
+ * MUI tokens are set here (and on .mui-theme-*) so Artist Studio iframes
+ * pick up the preset — those frames do not use body.theme-dark. */
+html.scx-enabled.scx-theme,
+html.scx-enabled.scx-theme .mui-theme-dark,
+html.scx-enabled.scx-theme .mui-theme-light,
+html.scx-enabled.scx-theme [class*="mui-theme-"] {
+  /* Idle glyphs mix toward the page so they stay distinct when accent ≈ muted */
+  --scx-icon-idle: color-mix(in srgb, var(--scx-text) 38%, var(--scx-background));
+  --mui-palette-background-tonal: var(--scx-surface-raised) !important;
+  --mui-palette-text-primary: var(--scx-text) !important;
+  --mui-palette-text-secondary: var(--scx-text-muted) !important;
+  --mui-palette-action-active: var(--scx-icon-idle) !important;
+  --mui-palette-primary-main: var(--scx-accent) !important;
+  --mui-palette-primary-light: var(--scx-text) !important;
+  --mui-palette-primary-dark: var(--scx-accent) !important;
+  --mui-palette-primary-contrastText: var(--scx-background) !important;
+  --mui-palette-secondary-main: var(--scx-link) !important;
+  --mui-palette-secondary-contrastText: var(--scx-background) !important;
+  --mui-palette-brand-main: var(--scx-accent) !important;
+  --mui-palette-common-white: var(--scx-text) !important;
+  --mui-palette-common-black: var(--scx-background) !important;
+  --tag-default-background-color: var(--scx-surface-raised) !important;
+  --tag-default-font-color: var(--scx-text) !important;
+}
+
+html.scx-enabled.scx-theme .MuiBox-root {
+  --mui-palette-background-default: transparent !important;
+}
+
+/* Toasts use --highlight-color (kept transparent globally so lists stay clear) */
+html.scx-enabled.scx-theme #gritter-notice-wrapper {
+  --highlight-color: var(--scx-surface-raised) !important;
+  --background-highlight-color: var(--scx-surface-raised) !important;
+  --surface-color: var(--scx-surface-raised) !important;
+  max-width: 500px !important;
+  width: auto !important;
+}
+
+html.scx-enabled.scx-theme .gritter-item-wrapper,
+html.scx-enabled.scx-theme #gritter-notice-wrapper > .gritter-item {
+  width: max-content !important;
+  max-width: 100% !important;
+  flex: 1 !important;
+}
+
+html.scx-enabled.scx-theme #gritter-notice-wrapper .gritter-with-image {
+  max-width: 100% !important;
+}
+
+/* "View all" tile overlay uses background-color: var(--surface-color) */
+html.scx-enabled.scx-theme .readMoreTile__countWrapper {
+  --surface-color: var(--scx-background) !important;
+}
+
+html.scx-enabled.scx-theme .header {
+  box-shadow: 0 1px 0 var(--scx-border) !important;
+  backdrop-filter: blur(14px);
+}
+
+html.scx-enabled.scx-theme .profileHeader .featuredProfiles {
+  background-color: var(--scx-background) !important;
+}
+
+
+/* Artist header text colors */
+html.scx-enabled.scx-theme .g-type-shrinkwrap-block.g-type-shrinkwrap-large-primary,
+html.scx-enabled.scx-theme .g-type-shrinkwrap-block.g-type-shrinkwrap-primary,
+html.scx-enabled.scx-theme .g-type-shrinkwrap-large-primary,
+html.scx-enabled.scx-theme .g-type-shrinkwrap-primary {
+  color: var(--scx-text) !important;
+}
+
+html.scx-enabled.scx-theme .g-type-shrinkwrap-block.g-type-shrinkwrap-large-secondary,
+html.scx-enabled.scx-theme .g-type-shrinkwrap-block.g-type-shrinkwrap-secondary,
+html.scx-enabled.scx-theme .g-type-shrinkwrap-large-secondary,
+html.scx-enabled.scx-theme .g-type-shrinkwrap-large-secondary:visited,
+html.scx-enabled.scx-theme .g-type-shrinkwrap-secondary,
+html.scx-enabled.scx-theme .g-type-shrinkwrap-secondary:visited {
+  color: var(--scx-text-muted) !important;
+}
+
+html.scx-enabled.scx-theme .MuiButton-outlined:not(.Mui-selected):not(.MuiButton-colorContrast),
+html.scx-enabled.scx-theme .MuiButton-text:not(.Mui-selected):not(.MuiButton-colorContrast) {
+  color: var(--scx-text) !important;
+  border-color: var(--scx-border) !important;
+}
+
+/* Track stats cards: remount primary-main onto text-primary so the
+ * repost (and liked) counts match plays, like default SoundCloud. */
+html.scx-enabled.scx-theme .MuiPaper-root {
+  --mui-palette-background-paper: var(--scx-surface) !important;
+  background-image: none !important;
+}
+
+html.scx-enabled.scx-theme .createPlaylistSuggestion .createPlaylistSuggestion__addContainer {
+  --surface-color: var(--scx-background) !important;
+}
+
+html.scx-enabled.scx-theme a[href*="/you/insights?"] {
+  background: var(--scx-surface-raised) !important;
+  background-color: var(--scx-surface-raised) !important;
+  color: var(--scx-text) !important;
+  border: 1px solid var(--scx-border) !important;
+  box-shadow: none !important;
+}
+
+html.scx-enabled.scx-theme a[href*="/you/insights?"]:hover {
+  border-color: var(--scx-accent) !important;
+}
+
+/* Tags: classic .sc-tag reads --tag-default-*. Player iframe chips
+ * (MuiChip-colorSecondary) ignore that and often have no body.theme-dark. */
+html.scx-enabled.scx-theme .sc-tag,
+html.scx-enabled.scx-theme .MuiChip-root {
+  --mui-palette-secondary-main: var(--scx-surface-raised);
+  --mui-palette-secondary-contrastText: var(--scx-text);
+  background-color: var(--scx-surface-raised) !important;
+  color: var(--scx-text) !important;
+  border-color: var(--scx-border) !important;
+}
+
+html.scx-enabled.scx-theme .sc-tag:hover,
+html.scx-enabled.scx-theme .MuiChip-root:hover,
+html.scx-enabled.scx-theme .MuiChip-clickable:hover {
+  background-color: var(--scx-surface) !important;
+  border-color: var(--scx-accent) !important;
+  color: var(--scx-text) !important;
+}
+
+html.scx-enabled.scx-theme .MuiChip-label {
+  color: inherit !important;
+}
+
+/* Player and queue panel */
+html.scx-enabled.scx-theme .playControls,
+html.scx-enabled.scx-theme .playControls__bg,
+html.scx-enabled.scx-theme .playControls__wrapper,
+html.scx-enabled.scx-theme .playControls__inner {
+  background-color: var(--scx-surface) !important;
+  border-top-color: var(--scx-border) !important;
+}
+
+html.scx-enabled.scx-theme .playControls__inner {
+  box-shadow: var(
+    --scx-player-shadow,
+    0 -1px 0 var(--scx-border),
+    0 -12px 32px rgb(0 0 0 / 22%)
+  ) !important;
+}
+
+html.scx-enabled.scx-theme .queue {
+  border: 1px solid var(--scx-border) !important;
+  overflow: hidden !important;
+  box-shadow: var(--scx-shadow) !important;
+}
+
+html.scx-enabled[class*="scx-radius-"] .queue__panel,
+html.scx-enabled[class*="scx-radius-"] .playControlsPanel__inner {
+  border-radius: 0 !important;
+}
+
+html.scx-enabled.scx-theme .quotaMeter__link,
+html.scx-enabled.scx-theme .quotaMeter__link:link,
+html.scx-enabled.scx-theme .quotaMeter__link:visited,
+html.scx-enabled.scx-theme .quotaMeter__upsellText .quotaMeter__link,
+html.scx-enabled.scx-theme .g-dark .quotaMeter__link {
+  color: var(--scx-accent) !important;
+}
+
+
+/* Apply rounding tokens whenever a scale class is active (incl. Default theme) */
+html.scx-enabled[class*="scx-radius-"] .headerSearch__input,
+html.scx-enabled[class*="scx-radius-"] .sc-button,
+html.scx-enabled[class*="scx-radius-"] button,
+html.scx-enabled[class*="scx-radius-"] input,
+html.scx-enabled[class*="scx-radius-"] textarea,
+html.scx-enabled[class*="scx-radius-"] select,
+html.scx-enabled[class*="scx-radius-"] .sc-tag,
+html.scx-enabled[class*="scx-radius-"] .MuiChip-root {
+  border-radius: var(--scx-radius-small) !important;
+}
+
+html.scx-enabled[class*="scx-radius-"] .sc-artwork,
+html.scx-enabled[class*="scx-radius-"] .playableTile__image,
+html.scx-enabled[class*="scx-radius-"] .soundBadge__artwork,
+html.scx-enabled[class*="scx-radius-"] .queueItemView__artworkImage,
+html.scx-enabled[class*="scx-radius-"] a[href*="/you/insights?"] {
+  border-radius: var(--scx-radius-medium) !important;
+}
+
+html.scx-enabled[class*="scx-radius-"] .queue {
+  border-radius: var(--scx-radius-large) !important;
+}
+

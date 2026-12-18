@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en" class="scx-enabled scx-theme-default scx-radius-medium">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SoundCloud UI Toolkit</title>
+    <link rel="stylesheet" href="../shared/tokens.css" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="control-center">
+      <header class="control-center__header">
+        <h1 class="control-center__title">SoundCloud UI Toolkit</h1>
+        <label class="switch-row switch-row--compact" for="extension-enabled">
+          <span class="switch-row__label">Enabled</span>
+          <input
+            id="extension-enabled"
+            class="switch-row__input"
+            type="checkbox"
+            role="switch"
+            checked
+          />
+          <span class="switch-row__track" aria-hidden="true">
+            <span class="switch-row__thumb"></span>
+          </span>
+        </label>
+      </header>
+
+      <div id="control-center-body" class="control-center__body">
+        <div class="control-center__column control-center__column--layout">
+          <section class="control-center__group" aria-labelledby="layout-heading">
+            <h2 id="layout-heading" class="control-center__group-title">
+              Layout
+            </h2>
+
+            <div class="feature-list">
+              <label class="switch-row" for="full-width">
+                <span class="switch-row__label">Enlarged layout</span>
+                <input
+                  id="full-width"
+                  class="switch-row__input"
+                  type="checkbox"
+                  role="switch"
+                  checked
+                />
+                <span class="switch-row__track" aria-hidden="true">
+                  <span class="switch-row__thumb"></span>
+                </span>
+              </label>
+
+              <label class="switch-row" for="enlarged-queue">
+                <span class="switch-row__label">Enlarged queue</span>
+                <input
+                  id="enlarged-queue"
+                  class="switch-row__input"
+                  type="checkbox"
+                  role="switch"
+                  checked
+                />
+                <span class="switch-row__track" aria-hidden="true">
+                  <span class="switch-row__thumb"></span>
+                </span>
+              </label>
+
+              <label class="switch-row" for="hide-artist-tools">
+                <span class="switch-row__label">Hide artist tools</span>
+                <input
+                  id="hide-artist-tools"
+                  class="switch-row__input"
+                  type="checkbox"
+                  role="switch"
+                />
+                <span class="switch-row__track" aria-hidden="true">
+                  <span class="switch-row__thumb"></span>
+                </span>
+              </label>
+            </div>
+          </section>
+
+          <section class="control-center__group" aria-labelledby="hero-heading">
+            <h2 id="hero-heading" class="control-center__group-title">Hero</h2>
+
+            <div class="hero-fields">
+              <label class="hero-field" for="hero-background-style">
+                <span class="hero-field__label">Background style</span>
+                <span class="hero-field__hint"
+                  >Cover matching samples artwork from sndcdn.com</span
+                >
+                <select
+                  id="hero-background-style"
+                  class="hero-field__select"
+                  aria-label="Hero background style"
+                >
+                  <option value="default" selected>Default</option>
+                  <option value="accent">Accent</option>
+                  <option value="text">Text</option>
+                  <option value="transparent">Transparent</option>
+                  <option value="cover">Cover matching</option>
+                </select>
+              </label>
+
+              <label class="hero-field" for="hero-waveform-style">
+                <span class="hero-field__label">Elements style</span>
+                <span class="hero-field__hint">Waveforms, title, play icon</span>
+                <select
+                  id="hero-waveform-style"
+                  class="hero-field__select"
+                  aria-label="Elements style"
+                >
+                  <option value="default" selected>Default</option>
+                  <option value="accent">Accent</option>
+                  <option value="text">Text</option>
+                </select>
+              </label>
+
+              <label class="switch-row" for="hide-avatar-placeholder">
+                <span class="switch-row__label">Hide avatar placeholder</span>
+                <input
+                  id="hide-avatar-placeholder"
+                  class="switch-row__input"
+                  type="checkbox"
+                  role="switch"
+                  checked
+                />
+                <span class="switch-row__track" aria-hidden="true">
+                  <span class="switch-row__thumb"></span>
+                </span>
+              </label>
+            </div>
+          </section>
+        </div>
+
+        <div class="control-center__column control-center__column--appearance">
+          <section
+            class="control-center__group"
+            aria-labelledby="appearance-heading"
+          >
+            <h2 id="appearance-heading" class="control-center__group-title">
+              Appearance
+            </h2>
+
+            <label class="hero-field" for="ui-font">
+              <span class="hero-field__label">Font</span>
+              <select
+                id="ui-font"
+                class="hero-field__select"
+                aria-label="Font"
+              ></select>
+            </label>
+
+            <label class="hero-field" for="ui-radius">
+              <span class="hero-field__label">Rounding</span>
+              <select
+                id="ui-radius"
+                class="hero-field__select"
+                aria-label="Rounding"
+              ></select>
+            </label>
+
+            <div
+              class="theme-mode"
+              role="radiogroup"
+              aria-labelledby="theme-mode-label"
+            >
+              <span id="theme-mode-label" class="theme-mode__label">Colors</span>
+              <div class="theme-mode__options">
+                <label class="theme-mode__option">
+                  <input
+                    class="theme-mode__input"
+                    type="radio"
+                    name="theme-mode"
+                    value="presets"
+                    checked
+                  />
+                  <span class="theme-mode__chip">Presets</span>
+                </label>
+                <label class="theme-mode__option">
+                  <input
+                    class="theme-mode__input"
+                    type="radio"
+                    name="theme-mode"
+                    value="custom"
+                  />
+                  <span class="theme-mode__chip">Custom</span>
+                </label>
+              </div>
+            </div>
+
+            <div
+              id="theme-list"
+              class="theme-list"
+              aria-labelledby="appearance-heading"
+            ></div>
+
+            <div id="custom-theme-panel" class="custom-theme" hidden>
+              <div
+                id="custom-preset-list"
+                class="custom-theme__presets"
+                role="radiogroup"
+                aria-labelledby="custom-preset-heading"
+                hidden
+              ></div>
+
+              <div
+                class="custom-theme__preview"
+                id="custom-theme-preview"
+                aria-hidden="true"
+              >
+                <span class="custom-theme__preview-surface"></span>
+                <span class="custom-theme__preview-accent"></span>
+                <span class="custom-theme__preview-text">Aa</span>
+              </div>
+
+              <div class="custom-theme__fields" id="custom-theme-fields"></div>
+
+              <div class="custom-theme__actions">
+                <button type="button" class="custom-theme__btn" id="custom-reset">
+                  Reset colors
+                </button>
+                <button type="button" class="custom-theme__btn" id="custom-save">
+                  Save preset
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <div
+      id="cover-permission-prompt"
+      class="cover-permission-prompt"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cover-permission-prompt-title"
+      hidden
+    >
+      <div class="cover-permission-prompt__backdrop"></div>
+      <div class="cover-permission-prompt__card">
+        <h2
+          id="cover-permission-prompt-title"
+          class="cover-permission-prompt__title"
+        >
+          Allow cover matching?
+        </h2>
+        <p class="cover-permission-prompt__body">
+          Cover matching samples artwork from sndcdn.com so the hero can tint
+          to the current track.
+        </p>
+        <div class="cover-permission-prompt__actions">
+          <button
+            type="button"
+            class="cover-permission-prompt__btn cover-permission-prompt__btn--secondary"
+            id="cover-permission-cancel"
+          >
+            Cancel
+          </button>
+          <button
+            type="button"
+            class="cover-permission-prompt__btn cover-permission-prompt__btn--primary"
+            id="cover-permission-allow"
+          >
+            Allow
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="whats-new-prompt"
+      class="whats-new-prompt"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="whats-new-title"
+      hidden
+    >
+      <div class="whats-new-prompt__backdrop" id="whats-new-backdrop"></div>
+      <div class="whats-new-prompt__card">
+        <h2 id="whats-new-title" class="whats-new-prompt__title">
+          What’s new
+        </h2>
+        <p class="whats-new-prompt__version">
+          Version <span id="whats-new-version"></span>
+        </p>
+        <ul id="whats-new-list" class="whats-new-prompt__list"></ul>
+        <div class="whats-new-prompt__actions">
+          <button
+            type="button"
+            class="whats-new-prompt__btn"
+            id="whats-new-dismiss"
+          >
+            Got it
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="review-prompt"
+      class="review-prompt"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="review-prompt-title"
+      hidden
+    >
+      <div class="review-prompt__backdrop" id="review-prompt-backdrop"></div>
+      <div class="review-prompt__card">
+        <h2 id="review-prompt-title" class="review-prompt__title">
+          Do you like this extension?
+        </h2>
+        <p class="review-prompt__body">
+          A Chrome Web Store review helps others find the toolkit.
+        </p>
+        <div
+          id="review-prompt-stars"
+          class="review-prompt__stars"
+          role="radiogroup"
+          aria-label="Rate this extension"
+        >
+          <button
+            type="button"
+            class="review-prompt__star"
+            data-rating="1"
+            aria-label="1 star"
+          >
+            ★
+          </button>
+          <button
+            type="button"
+            class="review-prompt__star"
+            data-rating="2"
+            aria-label="2 stars"
+          >
+            ★
+          </button>
+          <button
+            type="button"
+            class="review-prompt__star"
+            data-rating="3"
+            aria-label="3 stars"
+          >
+            ★
+          </button>
+          <button
+            type="button"
+            class="review-prompt__star"
+            data-rating="4"
+            aria-label="4 stars"
+          >
+            ★
+          </button>
+          <button
+            type="button"
+            class="review-prompt__star"
+            data-rating="5"
+            aria-label="5 stars"
+          >
+            ★
+          </button>
+        </div>
+        <div class="review-prompt__actions">
+          <button
+            type="button"
+            class="review-prompt__btn"
+            id="review-prompt-dismiss"
+          >
+            Not now
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="../shared/settings/catalogs.js"></script>
+    <script src="../shared/settings/apply.js"></script>
+    <script src="../shared/settings.js"></script>
+    <script src="whats-new.js"></script>
+    <script src="review-prompt.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

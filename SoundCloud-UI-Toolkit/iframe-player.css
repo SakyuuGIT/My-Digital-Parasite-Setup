@@ -1,0 +1,79 @@
+/*
+ * SoundCloud UI Toolkit — player iframe layout
+ *
+ * Applied once per document from content.js as #scx-extension-css.
+ */
+html.scx-enabled.scx-full-width main#main,
+html.scx-enabled.scx-full-width main.MuiBox-root {
+  width: 100% !important;
+  max-width: 1800px !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/*
+ * Two-column grid on the track *body* parent (the MuiStack after the two
+ * Track header sections — e.g. .mui-xh7knn), matching .l-fluid-fixed.
+ * Do not key this off the aside; the sidebar is only a grid item.
+ * Breakpoint matches classic listen (.l-fluid-fixed) at 1200px.
+ */
+@media (min-width: 1200px) {
+  html.scx-enabled.scx-full-width
+    main#main
+    > .MuiStack-root
+    > section[aria-label="Track header"]
+    + section[aria-label="Track header"]
+    + .MuiStack-root {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) 30% !important;
+    gap: 30px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  html.scx-enabled.scx-full-width
+    main#main
+    > .MuiStack-root
+    > section[aria-label="Track header"]
+    + section[aria-label="Track header"]
+    + .MuiStack-root
+    > * {
+    min-width: 0 !important;
+  }
+
+  html.scx-enabled.scx-full-width
+    main#main
+    > .MuiStack-root
+    > section[aria-label="Track header"]
+    + section[aria-label="Track header"]
+    + .MuiStack-root
+    > :nth-child(1) {
+    grid-column: 1 !important;
+  }
+
+  html.scx-enabled.scx-full-width
+    main#main
+    > .MuiStack-root
+    > section[aria-label="Track header"]
+    + section[aria-label="Track header"]
+    + .MuiStack-root
+    > :nth-child(2) {
+    grid-column: 2 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  
+  html.scx-enabled.scx-full-width section[aria-label="Track header"] > div > div > div:nth-child(2) {
+    width: var(--scx-sidebar-width) !important;
+    height: 100%;
+  }
+
+  html.scx-enabled.scx-full-width aside[aria-label="Track sidebar"] {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+}
