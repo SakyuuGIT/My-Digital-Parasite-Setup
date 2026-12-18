@@ -4,11 +4,10 @@
 
 <br><br>
 
-<a href="https://sakyuugit.github.io/My-Digital-Parasite-Setup/"><img src="docs/assets/badges/site.png" alt="Open the site"></a>
+<a href="https://sakyuugit.github.io/digital-parasite-preview/"><img src="docs/assets/badges/site.png" alt="Open the site"></a>
 <img src="docs/assets/badges/apps.png" alt="themed apps">
 <br>
 <img src="docs/assets/badges/corners.png" alt="corners: square">
-<img src="docs/assets/badges/palette.png" alt="palette: 9 tokens">
 <br><br>
 <img src="docs/assets/badges/license.png" alt="license MIT">
 <img src="docs/assets/badges/platform.png" alt="platform Windows 11">
@@ -16,7 +15,7 @@
 <img src="docs/assets/badges/readme.png" alt="per-app README">
 
 <br><br>
-<a href="docs/assets/full-page.png">Full-page overview (image)</a> · site goes live when the repository is public
+<a href="docs/assets/full-page.png">Full-page overview (image)</a>
 
 </div>
 
