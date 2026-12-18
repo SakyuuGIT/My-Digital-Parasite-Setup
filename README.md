@@ -4,16 +4,19 @@
 
 <br><br>
 
-<a href="https://sakyuugit.github.io/My-Digital-Parasite-Setup/"><img src="docs/assets/badges/site.svg" alt="Open the site"></a>
-<img src="docs/assets/badges/apps.svg" alt="themed apps">
+<a href="https://sakyuugit.github.io/My-Digital-Parasite-Setup/"><img src="docs/assets/badges/site.png" alt="Open the site"></a>
+<img src="docs/assets/badges/apps.png" alt="themed apps">
 <br>
-<img src="docs/assets/badges/corners.svg" alt="corners: square">
-<img src="docs/assets/badges/palette.svg" alt="palette: 9 tokens">
+<img src="docs/assets/badges/corners.png" alt="corners: square">
+<img src="docs/assets/badges/palette.png" alt="palette: 9 tokens">
 <br><br>
-<img src="docs/assets/badges/license.svg" alt="license MIT">
-<img src="docs/assets/badges/platform.svg" alt="platform Windows 11">
-<img src="docs/assets/badges/privacy.svg" alt="tracking none">
-<img src="docs/assets/badges/readme.svg" alt="per-app README">
+<img src="docs/assets/badges/license.png" alt="license MIT">
+<img src="docs/assets/badges/platform.png" alt="platform Windows 11">
+<img src="docs/assets/badges/privacy.png" alt="tracking none">
+<img src="docs/assets/badges/readme.png" alt="per-app README">
+
+<br><br>
+<a href="docs/assets/full-page.png">Full-page overview (image)</a> · site goes live when the repository is public
 
 </div>
 
