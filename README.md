@@ -4,15 +4,15 @@
 
 <br><br>
 
-<a href="https://sakyuugit.github.io/My-Digital-Parasite-Setup/"><img src="docs/assets/badges/site.png" alt="Open the site"></a>
-<img src="docs/assets/badges/apps.png" alt="themed apps">
+<a href="https://sakyuugit.github.io/My-Digital-Parasite-Setup/"><img src="docs/assets/badges/site.png" height="28" alt="Open the site"></a>
+<img src="docs/assets/badges/apps.png" height="28" alt="themed apps">
 <br>
-<img src="docs/assets/badges/corners.png" alt="corners: square">
+<img src="docs/assets/badges/corners.png" height="28" alt="corners: square">
 <br><br>
-<img src="docs/assets/badges/license.png" alt="license MIT">
-<img src="docs/assets/badges/platform.png" alt="platform Windows 11">
-<img src="docs/assets/badges/privacy.png" alt="tracking none">
-<img src="docs/assets/badges/readme.png" alt="per-app README">
+<img src="docs/assets/badges/license.png" height="20" alt="license MIT">
+<img src="docs/assets/badges/platform.png" height="20" alt="platform Windows 11">
+<img src="docs/assets/badges/privacy.png" height="20" alt="tracking none">
+<img src="docs/assets/badges/readme.png" height="20" alt="per-app README">
 
 <br><br>
 <a href="docs/assets/full-page.png">Full-page overview (image)</a>
