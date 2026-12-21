@@ -4,15 +4,15 @@
 
 <br><br>
 
-<a href="https://sakyuugit.github.io/My-Digital-Parasite-Setup/"><img src="docs/assets/badges/site.png" height="28" alt="Open the site"></a>
-<img src="docs/assets/badges/apps.png" height="28" alt="themed apps">
+<a href="https://sakyuugit.github.io/My-Digital-Parasite-Setup/"><img src="https://img.shields.io/badge/OPEN_THE_SITE-ff2d7a?style=for-the-badge&labelColor=12121f" height="28" alt="Open the site"></a>
+<a href="#components"><img src="https://img.shields.io/badge/22-THEMED_APPS-00e5ff?style=for-the-badge&labelColor=12121f" height="28" alt="themed apps"></a>
 <br>
-<img src="docs/assets/badges/corners.png" height="28" alt="corners: square">
+<a href="#about-digital-parasite"><img src="https://img.shields.io/badge/CORNERS-SQUARE-39ff88?style=for-the-badge&labelColor=12121f" height="28" alt="corners: square"></a>
 <br><br>
-<img src="docs/assets/badges/license.png" height="20" alt="license MIT">
-<img src="docs/assets/badges/platform.png" height="20" alt="platform Windows 11">
-<img src="docs/assets/badges/privacy.png" height="20" alt="tracking none">
-<img src="docs/assets/badges/readme.png" height="20" alt="per-app README">
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-39ff88?style=flat&labelColor=12121f" height="20" alt="license MIT"></a>
+<a href="#getting-started"><img src="https://img.shields.io/badge/platform-Windows_11-00e5ff?style=flat&labelColor=12121f" height="20" alt="platform Windows 11"></a>
+<a href="docs/index.html"><img src="https://img.shields.io/badge/tracking-none-39ff88?style=flat&labelColor=12121f" height="20" alt="tracking none"></a>
+<a href="#components"><img src="https://img.shields.io/badge/docs-per--app_README-ff2d7a?style=flat&labelColor=12121f" height="20" alt="per-app README"></a>
 
 <br><br>
 <a href="docs/assets/full-page.png">Full-page overview (image)</a>
