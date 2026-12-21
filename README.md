@@ -37,8 +37,8 @@ A collection of themes and configuration files for my Windows environment, built
 | 💻 [Windows Terminal](./Powershell) | Windows Terminal settings and color scheme | `settings.json` |
 | 🦀 [WinRust](./WinRust) | Taskbar / file manager theme, square and rounded, accent line on the bar | `Apply-DigitalParasite.ps1` + `palette.example.txt` |
 | 📟 [YASB (Okinami)](./YASB) | Okinami-based YASB bar | `config.yaml` + `styles.css` — [Source: MrDLingters/Okinami_YASB](https://github.com/MrDLingters/Okinami_YASB) |
-| 📟 [YASB (Akira)](./YASB-Akira) | i3WM-inspired YASB bar (square, no rounding, bottom of the screen) | `config.yaml` + `styles.css` — [Source: AmNweb/Akira_YASB](https://github.com/AmNweb/Akira_YASB) |
-| 📟 [YASB (Shibumi)](./YASB-Shibumi) | Hyprland-inspired YASB bar | `config.yaml` + `styles.css` — [Source: AmNweb/Shibumi_YASB](https://github.com/AmNweb/Shibumi_YASB) |
+| 📟 [YASB (Akira)](./YASB-Akira) | i3WM-inspired YASB bar (square, no rounding, bottom of the screen) | `config.yaml` + `styles.css` — [Source: MrDLingters/Akira_YASB](https://github.com/MrDLingters/Akira_YASB) |
+| 📟 [YASB (Shibumi)](./YASB-Shibumi) | Hyprland-inspired YASB bar | `config.yaml` + `styles.css` — [Source: MrDLingters/Shibumi_YASB](https://github.com/MrDLingters/Shibumi_YASB) |
 | 🤖 [Hermes](./Hermes) | Hermes Agent skin | `digital-parasite.yaml` |
 | 🌐 [Chrome / Edge](./Chrome) | Browser theme (Manifest V3) | `manifest.json` |
 | 🦊 [Zen Browser](./Zen-Browser) | Zen Browser theme (userChrome.css) | `digital-parasite.css` |
@@ -47,7 +47,7 @@ A collection of themes and configuration files for my Windows environment, built
 | 📓 [Obsidian](./Obsidian) | Obsidian theme (Cyberpunk-based) | `Cyberpunk/theme.css` |
 | 🌐 [Vivaldi](./Vivaldi) | Square Vivaldi interface (CSS modification) | `digital-parasite.css` |
 | 🗂️ [Rusty Files](./Rusty-Files) | Rusty Files theme folder + icons | `Digital Parasite/theme.toml`, `Square-Build/` (fully square build) |
-| 🖼️ [Wallpaper](./Wallpaper) | Digital Parasite wallpapers | `Capri wallpaper.jpg` |
+| 🖼️ [Wallpaper](./Wallpaper) | Digital Parasite wallpapers | `Capri *`, `D & Capri *`, `D *` images |
 | 🎯 [Kovaak's](./Kovaak) | Kovaak's aim trainer theme | `! Sakyuu - Digital Parasite.json` |
 | 🎮 [Steam](./Steam) | Steam client theme (Millennium) | `Steam.css` |
 | 🧑‍💻 [Visual Studio Code](./VS-code) | VS Code color customizations | `settings.json` |
@@ -84,8 +84,8 @@ Some themes load stylesheets or other resources from their upstream projects, so
 - **Nilesoft Shell:** [Official website](https://www.nilesoft.org/)
 - **Windows Terminal:** [Official website](https://aka.ms/terminal)
 - **YASB / Okinami:** [MrDLingters/Okinami_YASB](https://github.com/MrDLingters/Okinami_YASB) by Darren Lingters — bar structure and color-scheme switching.
-- **YASB / Akira:** [AmNweb/Akira_YASB](https://github.com/AmNweb/Akira_YASB) — i3WM-inspired layout.
-- **YASB / Shibumi:** [AmNweb/Shibumi_YASB](https://github.com/AmNweb/Shibumi_YASB) — Hyprland-inspired layout.
+- **YASB / Akira:** [MrDLingters/Akira_YASB](https://github.com/MrDLingters/Akira_YASB) — i3WM-inspired layout.
+- **YASB / Shibumi:** [MrDLingters/Shibumi_YASB](https://github.com/MrDLingters/Shibumi_YASB) — Hyprland-inspired layout.
 - **Rusty Files:** [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) — file manager
 - **Vivaldi:** [Official website](https://vivaldi.com/) — browser with a web-based interface
 - **Hermes Agent:** [Official website](https://hermes-agent.nousresearch.com/docs)

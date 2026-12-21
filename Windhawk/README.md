@@ -5,10 +5,9 @@ Twelve [Windhawk](https://windhawk.net/) mod configurations themed with the Digi
 ## Installation
 
 1. Install [Windhawk](https://windhawk.net/).
-2. Open Windhawk and go to the **Mods** tab.
-3. For each mod listed below, import the corresponding `.yaml` file:
-   - Click **Import** (or **Advanced** → **Import**).
-   - Select the `.yaml` file from this folder.
+2. Open Windhawk and install each mod listed below.
+3. For each one, open its **Settings** tab, switch to **Textual mode**, paste the
+   contents of the matching `.yaml` file from this folder and save.
 4. Enable the mods and restart Windows if prompted.
 
 ## Mods

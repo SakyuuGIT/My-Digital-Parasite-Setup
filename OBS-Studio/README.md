@@ -6,7 +6,7 @@ A Digital Parasite theme for OBS Studio, based on the Yami Default theme family.
 
 1. Download `DigitalParasite.ovt` from this folder.
 2. In OBS Studio, go to **Settings → Appearance**.
-3. Under **Theme**, select **DigitalParasite**.
+3. Under **Theme**, select **Yami**, then select the **Digital Parasite** variant.
 4. Restart OBS Studio if prompted.
 
 ## Notes

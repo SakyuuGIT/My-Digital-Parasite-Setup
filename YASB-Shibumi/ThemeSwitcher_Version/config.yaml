@@ -56,8 +56,6 @@ widgets:
     type: yasb.home.HomeWidget
     options:
       label: "<span>家</span>"
-      system_menu: true
-      power_menu: false
       menu_list:
       - title: User Home
         path: '~'
@@ -343,8 +341,6 @@ widgets:
       show_battery: false
       show_in_popup: 1
       show_volume: false
-      show_network: true
-      use_hook: true
       icons_per_row: 3
       show_network: false
       use_hook: false # Whether to use the new systray hook instead of the legacy systray monitor

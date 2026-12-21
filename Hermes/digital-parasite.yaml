@@ -115,3 +115,25 @@ customCSS: |
     --portal-radius-settings-link: 0;
     --portal-radius-settings-nav-row: 0;
   }
+  /* SMS bubbles: Sakyuu answers from the right (green), Capri writes from the left (rose). Square corners, pixel tail. */
+  html:root[data-shell="portal"]:not(#hermes-skin) [data-slot="aui_user-message-root"] div:has(> .composer-human-message) {
+    width: fit-content; max-width: min(80%, 40rem); margin-inline-start: auto; margin-inline-end: 10px;
+  }
+  html:root[data-shell="portal"]:not(#hermes-skin) [data-slot="aui_user-message-root"] .composer-human-message {
+    background-color: #10231f; color: #e8e6f0; border: 1px solid #39ff88; box-shadow: -3px 3px 0 rgb(0 229 255 / 0.22);
+  }
+  [data-slot="aui_user-message-root"] div:has(> .composer-human-message)::after,
+  [data-slot="aui_assistant-message-content"] .aui-md[data-reply-content]::before {
+    content: ""; position: absolute; bottom: 0; width: 9px; height: 11px; pointer-events: none;
+  }
+  [data-slot="aui_user-message-root"] div:has(> .composer-human-message)::after {
+    inset-inline-start: 100%; background: #39ff88; clip-path: polygon(0 0, 100% 100%, 0 100%);
+  }
+  [data-slot="aui_user-message-root"] [data-slot="timeline-timestamp"] { align-self: flex-end; margin-inline-end: 10px; }
+  html:root[data-shell="portal"]:not(#hermes-skin) [data-slot="aui_assistant-message-content"] .aui-md[data-reply-content] {
+    position: relative; overflow: visible; width: fit-content; max-width: min(92%, 52rem); margin-inline-start: 10px;
+    padding: 8px 14px; background: #15111f; color: #e8e6f0; border: 1px solid #ff2d7a; box-shadow: 3px 3px 0 rgb(0 229 255 / 0.22);
+  }
+  [data-slot="aui_assistant-message-content"] .aui-md[data-reply-content]::before {
+    inset-inline-end: 100%; background: #ff2d7a; clip-path: polygon(100% 0, 100% 100%, 0 100%);
+  }

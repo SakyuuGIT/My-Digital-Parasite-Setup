@@ -196,14 +196,6 @@ widgets:
         class_name: "system-widget"
         callbacks:
           on_left: "exec start_menu"
-  lines:
-    type: "yasb.custom.CustomWidget"
-    options:
-      label: "\u007c"
-      label_alt: "\u007c"
-      class_name: "separator-widget"
-      callbacks:
-        on_left: "do_nothing"
   komorebi_workspaces:
     type: "komorebi.workspaces.WorkspaceWidget"
     options:
@@ -276,8 +268,6 @@ widgets:
       show_battery: false
       show_in_popup: 1
       show_volume: false
-      show_network: true
-      use_hook: true
       icons_per_row: 3
       show_network: false
       use_hook: false # Whether to use the new systray hook instead of the legacy systray monitor

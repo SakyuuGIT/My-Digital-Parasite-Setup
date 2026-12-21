@@ -5,8 +5,8 @@ Parsed from `https://soundcloud.com/` and its production assets on
 JavaScript contains only the shell. The semantic class names below also occur
 in the current JavaScript bundles.
 
-Normalized browser-rendered trees for representative routes are stored in
-`snapshots/dom/`; see `snapshots/README.md` for coverage and capture status.
+`npm run snapshot:dom` writes normalized browser-rendered trees for
+representative routes to `snapshots/dom/` (not included in this copy).
 
 ## Best override surface
 

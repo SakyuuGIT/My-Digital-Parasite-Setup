@@ -110,17 +110,16 @@ preset and rounding scale so you can preview them in the popup.
 - Uses semantic class names where possible to reduce breakage when SoundCloud
   deploys new asset hashes.
 
-Developer notes: `SELECTORS.md` (selector map) and `snapshots/` (normalized
-browser-rendered DOM trees) are for maintenance only and are excluded from the
-store package. Refresh route snapshots with `npm install --include=dev` and
+Developer notes: `SELECTORS.md` (selector map) is for maintenance only and is
+excluded from the store package. Generate DOM snapshots into `snapshots/` (not
+included in this copy) with `npm install --include=dev` and
 `npm run snapshot:dom`. Preset catalog lives in `shared/tokens.css`
 and `THEME_GROUPS` / `RADII` in `shared/settings/catalogs.js`. SoundCloud token mapping
 lives in `themes.css`.
 
 ## Publishing
 
-See [`store/LISTING.md`](store/LISTING.md) for Chrome Web Store listing copy,
-privacy answers, screenshots, and packaging steps. Build a store zip with:
+Build a store zip with:
 
 ```bash
 ./scripts/pack.sh

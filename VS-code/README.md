@@ -1,6 +1,6 @@
 # Visual Studio Code — Digital Parasite
 
-Instructions for using the Digital Parasite color theme in Visual Studio Code.
+Instructions for using the Digital Parasite color customizations in Visual Studio Code.
 
 ## Installation (manual)
 
@@ -17,7 +17,6 @@ Alternatively, add the following to your `settings.json`:
 
 ```json
 {
-  "workbench.colorTheme": "Digital Parasite",
   "editor.fontFamily": "JetBrains Mono, Consolas, monospace",
   "editor.fontSize": 13
 }
@@ -25,7 +24,8 @@ Alternatively, add the following to your `settings.json`:
 
 ## Notes
 
-The theme is angular, animated, and playful — errors pulse instead of staying static.
+This is not a standalone color theme: the customizations apply on top of whichever
+theme is active.
 
 ---
 

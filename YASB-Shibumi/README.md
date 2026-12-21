@@ -1,6 +1,6 @@
 # YASB — Digital Parasite (Shibumi)
 
-A [YASB](https://github.com/amnweb/yasb) bar based on the [Shibumi](https://github.com/AmNweb/Shibumi_YASB) theme by AmNweb, recolored with the Digital Parasite palette. Hyprland-inspired layout.
+A [YASB](https://github.com/amnweb/yasb) bar based on the [Shibumi](https://github.com/MrDLingters/Shibumi_YASB) theme by MrDLingters, recolored with the Digital Parasite palette. Hyprland-inspired layout.
 
 ## Installation
 
@@ -14,7 +14,7 @@ A [YASB](https://github.com/amnweb/yasb) bar based on the [Shibumi](https://gith
 - Hyprland-inspired layout with Digital Parasite colors.
 - Adjust `image_path` in `config.yaml` to point to your wallpaper folder.
 
-Based on Shibumi by AmNweb, recolored with the Digital Parasite palette.
+Based on Shibumi by MrDLingters, recolored with the Digital Parasite palette.
 
 ---
 
