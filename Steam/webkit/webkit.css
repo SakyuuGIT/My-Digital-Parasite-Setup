@@ -1,5 +1,5 @@
 @import "../colors.css";
-@import url(webkit/reservedWebkitColors.css);
+@import url(reservedWebkitColors.css);
 
 * {
     box-shadow: none !important;

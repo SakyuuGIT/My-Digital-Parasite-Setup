@@ -16,7 +16,8 @@
 2. Copy `komorebi.json` to your user profile folder (`%USERPROFILE%\komorebi.json`).
 3. Copy `komorebi.bar.json` to your user profile folder (`%USERPROFILE%\komorebi.bar.json`).
 4. Copy `whkdrc` to `%USERPROFILE%\.config\whkdrc`.
-5. Start Komorebi (`komorebic start`) and whkd (`whkd`).
+5. Download the application rules that `komorebi.json` points to: `komorebic fetch-app-specific-configuration`.
+6. Start Komorebi with whkd and the bar: `komorebic start --whkd --bar`.
 
 ## Notes
 

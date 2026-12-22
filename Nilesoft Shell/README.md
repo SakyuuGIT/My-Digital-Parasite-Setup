@@ -11,11 +11,6 @@ A Nilesoft Shell theme using the Digital Parasite palette. Includes a rose borde
    - Installer: `C:\Program Files\Nilesoft Shell\imports\theme.nss`
 3. Restart Windows Explorer (`taskkill /f /im explorer.exe && start explorer.exe`).
 
-### Manual selection
-1. Install [Nilesoft Shell](https://www.nilesoft.org/).
-2. Open Nilesoft Shell settings.
-3. Select **DigitalParasite** as the theme.
-
 ## Notes
 
 - The theme includes a rose border around context menus.

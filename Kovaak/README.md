@@ -10,7 +10,7 @@ A Kovaak's (FPS Aim Trainer) theme using the Digital Parasite palette.
 
 ## Palette.ini
 
-The `Palette.ini` file (located in `Saved/Config/WindowsNoEditor/`) controls the HUD colors. A Digital Parasite version is included in this folder — copy it to `Saved/Config/WindowsNoEditor/Palette.ini` to apply.
+The `Palette.ini` file (located in `%LOCALAPPDATA%\FPSAimTrainer\Saved\Config\WindowsNoEditor\`) controls the HUD colors. A Digital Parasite version is included in this folder — close the game, back up your own file, then copy this one to `%LOCALAPPDATA%\FPSAimTrainer\Saved\Config\WindowsNoEditor\Palette.ini`.
 
 ## Credits
 
