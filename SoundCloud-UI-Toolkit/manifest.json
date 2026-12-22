@@ -1,10 +1,13 @@
 {
   "manifest_version": 3,
-  "name": "SoundCloud UI Toolkit: Dark Mode, Fullscreen, Custom Themes, and More",
+  "name": "SoundCloud UI Toolkit",
   "version": "1.5.4",
   "description": "Customize SoundCloud with themes, fonts, and hide artist tools. Palette presets, rounding, enlarged layout, and a queue preview.",
   "homepage_url": "https://kazansky.dev/products/soundcloud-ui-toolkit",
   "minimum_chrome_version": "121",
+  "browser_specific_settings": {
+    "gecko": { "id": "soundcloud-ui-toolkit@sakyuu", "strict_min_version": "128.0" }
+  },
   "permissions": [
     "storage",
     "scripting",
@@ -19,7 +22,8 @@
     "https://*.sndcdn.com/*"
   ],
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "background.js",
+    "scripts": ["background.js"]
   },
   "icons": {
     "16": "icons/icon-16.png",
