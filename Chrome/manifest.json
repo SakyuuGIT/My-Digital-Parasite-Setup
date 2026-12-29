@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Digital Parasite — Capri",
-  "version": "1.1.0",
+  "version": "1.2.1",
   "description": "Neon rose & green theme inspired by Capri from Cyberpunk: Edgerunners 2. Digital Parasite palette.",
   "theme": {
     "colors": {
@@ -25,61 +25,6 @@
         18,
         31
       ],
-      "background_tab": [
-        10,
-        10,
-        18
-      ],
-      "background_tab_text": [
-        138,
-        136,
-        160
-      ],
-      "tab_text": [
-        255,
-        45,
-        122
-      ],
-      "tab_background_text": [
-        138,
-        136,
-        160
-      ],
-      "bookmark_text": [
-        232,
-        230,
-        240
-      ],
-      "ntp_background": [
-        10,
-        10,
-        18
-      ],
-      "ntp_text": [
-        232,
-        230,
-        240
-      ],
-      "ntp_link": [
-        255,
-        45,
-        122
-      ],
-      "ntp_header": [
-        18,
-        18,
-        31
-      ],
-      "omnibox_background": [
-        18,
-        18,
-        31
-      ],
-      "omnibox_text": [
-        232,
-        230,
-        240
-      ],
       "toolbar": [
         18,
         18,
@@ -95,35 +40,41 @@
         45,
         122
       ],
-      "toolbar_field": [
-        18,
-        18,
-        31
-      ],
-      "toolbar_field_text": [
+      "tab_text": [
         232,
         230,
         240
       ],
-      "toolbar_field_border": [
-        42,
-        42,
-        63
+      "tab_background_text": [
+        163,
+        160,
+        184
       ],
-      "toolbar_field_focus_background": [
+      "bookmark_text": [
+        232,
+        230,
+        240
+      ],
+      "omnibox_background": [
         10,
         10,
         18
       ],
-      "toolbar_field_focus_text": [
+      "omnibox_text": [
+        57,
+        255,
+        136
+      ],
+      "ntp_background": [
+        10,
+        10,
+        18
+      ],
+      "ntp_text": [
         232,
         230,
         240
       ]
-    },
-    "properties": {
-      "ntp_background_alignment": "center",
-      "ntp_background_repeat": "no-repeat"
     }
   }
 }

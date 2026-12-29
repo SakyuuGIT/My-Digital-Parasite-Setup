@@ -44,6 +44,7 @@ A collection of themes and configuration files for my Windows environment, built
 | 🦊 [Zen Browser](./Zen-Browser) | Zen Browser theme (userChrome.css) | `digital-parasite.css` |
 | 🦊 [Firefox](./Firefox) | Firefox theme (square UI) | `manifest.json`, `userChrome.css` |
 | 🌙 [Dark Reader](./Dark-Reader) | Dark Reader settings (JSON) | `digital-parasite-darkreader.json` |
+| 🛡️ [uBlock Origin](./uBlock-Origin) | uBlock Origin interface colours | `digital-parasite-uistyles.txt` |
 | 📓 [Obsidian](./Obsidian) | Obsidian theme (Cyberpunk-based) | `Cyberpunk/theme.css` |
 | 🌐 [Vivaldi](./Vivaldi) | Square Vivaldi interface (CSS modification) | `digital-parasite.css` |
 | 🗂️ [Rusty Files](./Rusty-Files) | Rusty Files theme folder + icons | `Digital Parasite/theme.toml`, `Square-Build/` (fully square build) |

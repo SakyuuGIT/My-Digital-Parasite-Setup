@@ -12,7 +12,7 @@ A [Dark Reader](https://darkreader.org/) settings export themed with the Digital
 ## Notes
 
 - Dark Reader dynamically transforms website colors. The settings file adjusts the dark scheme background and text colors to match Digital Parasite.
-- The selection color is set to rose for a consistent highlight.
+- The selection color is green and the scrollbar a darker rose.
 - You can further customize per-site overrides in Dark Reader's settings.
 
 ---

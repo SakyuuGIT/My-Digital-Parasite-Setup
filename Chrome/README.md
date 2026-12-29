@@ -2,8 +2,8 @@
 
 A browser theme (Chrome / Microsoft Edge) using the Digital Parasite palette.
 
-The active tab uses a rose label on a dark background; inactive tabs are dimmed so the
-selected tab stands out in the vertical tab strip.
+Off-white tab titles and bookmarks, rose toolbar icons, green address bar text, on a near-black frame.
+With vertical tabs, Edge paints every tab title with the same colour.
 
 ## Installation
 
