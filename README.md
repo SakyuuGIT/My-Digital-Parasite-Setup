@@ -5,7 +5,7 @@
 <br><br>
 
 <a href="https://sakyuugit.github.io/My-Digital-Parasite-Setup/"><img src="https://img.shields.io/badge/OPEN_THE_SITE-ff2d7a?style=for-the-badge&labelColor=12121f" height="28" alt="Open the site"></a>
-<a href="#components"><img src="https://img.shields.io/badge/25-COMPONENTS-00e5ff?style=for-the-badge&labelColor=12121f" height="28" alt="25 components"></a>
+<a href="#components"><img src="https://img.shields.io/badge/23-THEMED_APPS-00e5ff?style=for-the-badge&labelColor=12121f" height="28" alt="23 themed apps"></a>
 <br>
 <a href="#about-digital-parasite"><img src="https://img.shields.io/badge/CORNERS-SQUARE-39ff88?style=for-the-badge&labelColor=12121f" height="28" alt="corners: square"></a>
 <br><br>
