@@ -5,7 +5,7 @@
 <br><br>
 
 <a href="https://sakyuugit.github.io/My-Digital-Parasite-Setup/"><img src="https://img.shields.io/badge/OPEN_THE_SITE-ff2d7a?style=for-the-badge&labelColor=12121f" height="28" alt="Open the site"></a>
-<a href="#components"><img src="https://img.shields.io/badge/22-THEMED_APPS-00e5ff?style=for-the-badge&labelColor=12121f" height="28" alt="themed apps"></a>
+<a href="#components"><img src="https://img.shields.io/badge/26-COMPONENTS-00e5ff?style=for-the-badge&labelColor=12121f" height="28" alt="26 components"></a>
 <br>
 <a href="#about-digital-parasite"><img src="https://img.shields.io/badge/CORNERS-SQUARE-39ff88?style=for-the-badge&labelColor=12121f" height="28" alt="corners: square"></a>
 <br><br>
@@ -24,6 +24,14 @@
 A collection of themes and configuration files for my Windows environment, built around the **Digital Parasite** color palette — the theme of **Capri**, the engram from *Cyberpunk: Edgerunners 2*.
 
 > **Note:** This repository brings together third-party themes and personal configuration files. Original authors retain ownership of their work, and source links and credits are included where relevant.
+
+## Quick start
+
+```bash
+git clone --depth 1 https://github.com/SakyuuGIT/My-Digital-Parasite-Setup.git
+```
+
+Or [download the ZIP](https://github.com/SakyuuGIT/My-Digital-Parasite-Setup/archive/refs/heads/main.zip). There is no global installer: pick an app below and follow its `README.md`. Back up your existing settings first.
 
 ## Components
 
@@ -103,7 +111,7 @@ Some themes load stylesheets or other resources from their upstream projects, so
 
 ## Disclaimer
 
-This is a personal collection of themes and configuration files. All third-party software, themes, assets, and source code remain the property of their respective authors. Refer to the upstream projects and their licenses for applicable terms.
+This is a personal collection of themes and configuration files. All third-party software, themes, assets, and source code remain the property of their respective authors. Refer to the upstream projects and their licenses for applicable terms. See the individual component READMEs for source links and original licenses.
 
 ## 👤 Author
 
