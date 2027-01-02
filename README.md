@@ -47,7 +47,6 @@ Or [download the ZIP](https://github.com/SakyuuGIT/My-Digital-Parasite-Setup/arc
 | 📟 [YASB (Okinami)](./YASB) | Okinami-based YASB bar | `config.yaml` + `styles.css` — [Source: MrDLingters/Okinami_YASB](https://github.com/MrDLingters/Okinami_YASB) |
 | 📟 [YASB (Akira)](./YASB-Akira) | i3WM-inspired YASB bar (square, no rounding, bottom of the screen) | `config.yaml` + `styles.css` — [Source: MrDLingters/Akira_YASB](https://github.com/MrDLingters/Akira_YASB) |
 | 📟 [YASB (Shibumi)](./YASB-Shibumi) | Hyprland-inspired YASB bar | `config.yaml` + `styles.css` — [Source: MrDLingters/Shibumi_YASB](https://github.com/MrDLingters/Shibumi_YASB) |
-| 🤖 [Hermes](./Hermes) | Hermes Agent skin | `digital-parasite.yaml` |
 | 🌐 [Chrome / Edge](./Chrome) | Browser theme (Manifest V3) | `manifest.json` |
 | 🦊 [Zen Browser](./Zen-Browser) | Zen Browser theme (userChrome.css) | `digital-parasite.css` |
 | 🦊 [Firefox](./Firefox) | Firefox theme (square UI) | `manifest.json`, `userChrome.css` |
@@ -97,7 +96,6 @@ Some themes load stylesheets or other resources from their upstream projects, so
 - **YASB / Shibumi:** [MrDLingters/Shibumi_YASB](https://github.com/MrDLingters/Shibumi_YASB) — Hyprland-inspired layout.
 - **Rusty Files:** [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) — file manager
 - **Vivaldi:** [Official website](https://vivaldi.com/) — browser with a web-based interface
-- **Hermes Agent:** [Official website](https://hermes-agent.nousresearch.com/docs)
 - **Obsidian Cyberpunk theme:** [nxxxsooo/obsidian-cyberpunk-theme](https://github.com/nxxxsooo/obsidian-cyberpunk-theme)
 - **Chrome / Edge:** Browser theme via Manifest V3 theme API.
 - **Zen Browser:** Browser theme via userChrome.css (square UI, Digital Parasite palette).
